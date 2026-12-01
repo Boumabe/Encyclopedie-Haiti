@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Dossier de travail</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<style>
+.how{background:var(--card);border-radius:10px;padding:10px 14px;margin:0 0 12px}
+.how summary{cursor:pointer;font-weight:600;min-height:36px}
+.how ul{margin:8px 0 0;padding-left:18px}.how li{margin:4px 0;font-size:.9rem}
+.lg{display:grid;gap:4px;margin-top:10px;font-size:.86rem}
+.fl{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.fl button{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:6px 12px;min-height:38px;font-size:.88rem}
+.fl button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.ct{color:var(--mut);font-size:.85rem;margin:0 0 8px}
+.c2{background:var(--card);border-radius:12px;margin:0 0 8px;border:1px solid var(--line)}
+.ch{display:block;width:100%;text-align:left;background:none;border:0;padding:12px 14px;min-height:56px}
+.ch b{font-family:Georgia,serif;font-size:1.05rem}
+.ch .rl{display:block;color:var(--mut);font-size:.85rem;margin-top:2px}
+.cb{display:none;padding:0 14px 14px}
+.c2.open .cb{display:block;animation:fi .25s}
+.it{list-style:none;padding:0;margin:6px 0}
+.it li{padding:10px 0;border-top:1px solid var(--line)}
+.it .dtl{font-weight:700;font-size:.88rem}
+.tag{display:inline-block;font-size:.72rem;border-radius:5px;padding:1px 7px;margin-left:6px;background:var(--tint);color:var(--fg)}
+.it p{margin:4px 0}
+sup a{text-decoration:none;font-weight:700;padding:0 2px}
+ol.sr{margin:6px 0 0;padding-left:20px;font-size:.84rem}
+ol.sr li{margin:3px 0;word-break:break-word}
+.en{color:var(--mut)}
+</style>
+</head>
+<body>
+<div class="top"><div><h1 id="t"></h1><p class="sub" id="s"></p></div>
+<div class="lang" role="group" aria-label="Langue"><button id="bfr">FR</button><button id="bkr">KR</button></div></div>
+<div class="draft" id="d"></div>
+<main id="app"></main>
+<footer id="f"></footer>
+<script src="dosye.js"></script>
+</body>
+</html>

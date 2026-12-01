@@ -1,0 +1,1860 @@
+{
+ "ui": {
+  "fr": {
+   "t": "Pouvoir, argent et sanctions",
+   "s": "Dossier de travail : ce que disent les sources officielles et la presse.",
+   "draft": "Version de travail privée. Chaque ligne renvoie à une source. Une sanction, un audit ou une accusation ne sont pas une condamnation, sauf mention « Établi » pour un jugement. Présomption d’innocence.",
+   "how": "Comment lire ce dossier",
+   "rules": [
+    "Inclus : seulement ce qui est documenté par une liste officielle, une décision de justice, un audit officiel ou une enquête de presse reconnue.",
+    "Même règle pour tous, quel que soit le camp politique.",
+    "Les réponses et démentis sont indiqués quand ils existent dans les sources consultées.",
+    "Sources en anglais : résumées et traduites ; le lien renvoie à l’original.",
+    "Hors périmètre de cette première version : chefs de gangs et sanctions pour violations des droits humains.",
+    "Liste non exhaustive. Date de vérification : 30 novembre 2026."
+   ],
+   "f": [
+    "Tous",
+    "Sanctions du Canada",
+    "Sanctions des États-Unis",
+    "Condamnations",
+    "Audits"
+   ],
+   "cnt": "fiches",
+   "open": "Ouvrir",
+   "resp": "Réponses et démentis",
+   "unk": "Ce qui n’est pas établi",
+   "src": "Sources",
+   "en": "en anglais",
+   "role": "Fonction",
+   "trad": "Traduction créole à relire par un locuteur natif.",
+   "st": [
+    "Établi",
+    "Allégation officielle",
+    "Contesté",
+    "Peu documenté",
+    "À sourcer"
+   ],
+   "std": [
+    "fait juridique ou judiciaire vérifié (inscription sur une liste, condamnation)",
+    "accusation ou constat d’une autorité (gouvernement, audit), non tranché par un tribunal",
+    "démenti public ou recours de la personne ou de la société",
+    "peu de sources",
+    "à vérifier avant toute diffusion"
+   ],
+   "legend": "Les statuts"
+  },
+  "kr": {
+   "t": "Pouvwa, lajan ak sanksyon",
+   "s": "Dosye travay: sa sous ofisyèl yo ak laprès di.",
+   "draft": "Vèsyon travay prive. Chak liy ranvwaye l nan yon sous. Yon sanksyon, yon odit oswa yon akizasyon se pa yon kondanasyon, sof lè yo make « Etabli » pou yon jijman. Prezonpsyon inosans.",
+   "how": "Kijan pou li dosye sa a",
+   "rules": [
+    "Nou mete: sèlman sa ki dokimante pa yon lis ofisyèl, yon desizyon jistis, yon odit ofisyèl oswa yon ankèt laprès serye.",
+    "Menm règ pou tout moun, kèlkeswa kan politik la.",
+    "Nou make repons ak demanti yo lè yo egziste nan sous nou te konsilte yo.",
+    "Sous angle yo: nou rezime yo epi tradui yo; lyen an mennen nan orijinal la.",
+    "Pa nan premye vèsyon sa a: chèf gang ak sanksyon pou vyolasyon dwa moun.",
+    "Lis la pa konplè. Dat verifikasyon: 30 novanm 2026."
+   ],
+   "f": [
+    "Tout",
+    "Sanksyon Kanada",
+    "Sanksyon Etazini",
+    "Kondanasyon",
+    "Odit"
+   ],
+   "cnt": "fich",
+   "open": "Louvri",
+   "resp": "Repons ak demanti",
+   "unk": "Sa ki pa etabli",
+   "src": "Sous",
+   "en": "an angle",
+   "role": "Fonksyon",
+   "trad": "Yon moun ki pale kreyòl natifnatal dwe relire tradiksyon an.",
+   "st": [
+    "Etabli",
+    "Akizasyon ofisyèl",
+    "Diskite",
+    "Pa dokimante ase",
+    "Pou verifye"
+   ],
+   "std": [
+    "fè jiridik oswa jidisyè verifye (enskripsyon sou yon lis, kondanasyon)",
+    "akizasyon oswa konstat yon otorite (gouvènman, odit), yon tribinal poko deside",
+    "demanti piblik oswa rekou moun nan oswa konpayi an",
+    "ti sous",
+    "pou verifye anvan nenpòt difizyon"
+   ],
+   "legend": "Estati yo"
+  }
+ },
+ "src": {
+  "ca_sched": {
+   "t": "Canada – Règlement sur les mesures économiques spéciales visant Haïti, annexe (à jour au 19 oct. 2026)",
+   "u": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2022-226/page-2.html",
+   "l": "en"
+  },
+  "ca_231": {
+   "t": "Gazette du Canada – DORS/2022-231 (17 nov. 2022)",
+   "u": "https://gazette.gc.ca/rp-pr/p2/2022/2022-12-07/html/sor-dors231-eng.html",
+   "l": "en"
+  },
+  "ca_nr1104": {
+   "t": "Affaires mondiales Canada – communiqué du 4 nov. 2022",
+   "u": "https://www.canada.ca/en/global-affairs/news/2022/11/canada-imposes-sanctions-against-haitian-political-elites.html",
+   "l": "en"
+  },
+  "ca_nr1205": {
+   "t": "Affaires mondiales Canada – communiqué du 5 déc. 2022",
+   "u": "https://www.canada.ca/en/global-affairs/news/2022/12/canada-imposes-sanctions-against-haitian-economic-elites.html",
+   "l": "en"
+  },
+  "ca_nr1220": {
+   "t": "Affaires mondiales Canada – communiqué du 20 déc. 2022",
+   "u": "https://www.canada.ca/en/global-affairs/news/2022/12/canada-imposes-additional-sanctions-against-haitian-elites.html",
+   "l": "en"
+  },
+  "ca_nr0113": {
+   "t": "Affaires mondiales Canada – communiqué de janvier 2023 (FR)",
+   "u": "https://www.canada.ca/fr/affaires-mondiales/nouvelles/2023/01/le-canada-impose-des-sanctions-supplementaires-contre-des-membres-de-lelite-haitienne.html",
+   "l": "fr"
+  },
+  "aj_belizaire": {
+   "t": "Al Jazeera – Canada sanctionne deux « élites haïtiennes » (13 janv. 2023)",
+   "u": "https://www.aljazeera.com/news/2023/1/13/canada-imposes-fresh-sanctions-on-two-haitian-elites",
+   "l": "en"
+  },
+  "ca_25": {
+   "t": "Gazette du Canada – DORS/2023-25 (Privert, Succar)",
+   "u": "https://gazette.gc.ca/rp-pr/p2/2023/2023-03-01/html/sor-dors25-eng.html",
+   "l": "en"
+  },
+  "ca_56": {
+   "t": "Gazette du Canada – DORS/2023-56 (Cassy, Khawly)",
+   "u": "https://gazette.gc.ca/rp-pr/p2/2023/2023-04-12/html/sor-dors56-eng.html",
+   "l": "en"
+  },
+  "ca_126": {
+   "t": "Gazette du Canada – DORS/2023-126 (Delva, Victor)",
+   "u": "https://gazette.gc.ca/rp-pr/p2/2023/2023-07-05/html/sor-dors126-eng.html",
+   "l": "en"
+  },
+  "ca_nr0615": {
+   "t": "Affaires mondiales Canada – communiqué du 15 juin 2023",
+   "u": "https://www.canada.ca/en/global-affairs/news/2023/06/minister-joly-hosts-ministerial-meeting-on-haiti-with-international-partners.html",
+   "l": "en"
+  },
+  "ca_192": {
+   "t": "Gazette du Canada – DORS/2023-192 (Braun, Vorbe, Acra)",
+   "u": "https://gazette.gc.ca/rp-pr/p2/2023/2023-10-11/html/sor-dors192-eng.html",
+   "l": "en"
+  },
+  "ca_nr0921": {
+   "t": "Affaires mondiales Canada – communiqué du 21 sept. 2023",
+   "u": "https://www.canada.ca/en/global-affairs/news/2023/09/canada-imposes-additional-sanctions-against-members-of-haitian-economic-elite.html",
+   "l": "en"
+  },
+  "hl_3": {
+   "t": "HaitiLibre – trois membres de l’élite économique sanctionnés (22 sept. 2023)",
+   "u": "https://www.haitilibre.com/en/news-40559-haiti-flash-3-other-members-of-the-haitian-economic-elite-sanctioned-by-canada.html",
+   "l": "en"
+  },
+  "fc_braun": {
+   "t": "Cour fédérale du Canada – Braun c. Procureur général, 2025 CF 1684 (10 oct. 2025)",
+   "u": "https://decisions.fct-cf.gc.ca/fc-cf/decisions/en/529132/1/document.do",
+   "l": "en"
+  },
+  "gleaner_braun": {
+   "t": "Jamaica Gleaner – un banquier haïtien dément (27 sept. 2023)",
+   "u": "https://jamaica-gleaner.com/article/world-news/20230927/haitian-banker-denies-canadian-allegation-involvement-gang-violence",
+   "l": "en"
+  },
+  "ofac_1104": {
+   "t": "Trésor américain – communiqué du 4 nov. 2022 (Lambert, Latortue)",
+   "u": "https://home.treasury.gov/news/press-releases/jy1080",
+   "l": "en"
+  },
+  "ofac_1202": {
+   "t": "Trésor américain – communiqué du 2 déc. 2022 (Célestin, Fourcand)",
+   "u": "https://home.treasury.gov/news/press-releases/jy1137",
+   "l": "en"
+  },
+  "upi_lambert": {
+   "t": "UPI – le Sénat haïtien et le département d’État (4 nov. 2022)",
+   "u": "https://www.upi.com/Top_News/World-News/2022/11/04/US-sanctions-Haitian-Senate-president-for-narcotics-trafficking-extrajudicial-killing/7991667587252/",
+   "l": "en"
+  },
+  "pbs_ap": {
+   "t": "AP / PBS – sanctions américaines contre des politiciens haïtiens (4 nov. 2022)",
+   "u": "https://www.pbs.org/newshour/politics/u-s-sanctions-haitian-politicians-on-drug-trafficking-claims",
+   "l": "en"
+  },
+  "voa_lat": {
+   "t": "VOA – les États-Unis et le Canada sanctionnent des politiciens haïtiens",
+   "u": "https://voanews.com/a/us-canada-sanction-haitian-politicians-accused-of-gang-ties-/6821113.html",
+   "l": "en"
+  },
+  "hl_lat": {
+   "t": "HaitiLibre – Lambert et Latortue sanctionnés, tous les détails (5 nov. 2022)",
+   "u": "https://www.haitilibre.com/en/news-38056-haiti-flash-j-lambert-and-y-latortue-sanctioned-by-the-usa-all-the-details.html",
+   "l": "en"
+  },
+  "aol_cel": {
+   "t": "AP – les États-Unis sanctionnent deux autres Haïtiens (déc. 2022)",
+   "u": "https://www.aol.com/united-states-sanctions-two-more-165709345.html",
+   "l": "en"
+  },
+  "voa_cel": {
+   "t": "VOA – le Canada sanctionne trois politiciens haïtiens",
+   "u": "https://voanews.com/a/canada-imposes-sanctions-on-3-haitian-politicians/6842269.html",
+   "l": "en"
+  },
+  "cmc_bodeau": {
+   "t": "CMC / Jamaica Observer – les États-Unis sanctionnent Lamothe (3 juin 2023)",
+   "u": "https://www.jamaicaobserver.com/latest-news/us-sanctions-former-haitian-prime-minister-for-alleged-significant-corruption",
+   "l": "en"
+  },
+  "aol_mart": {
+   "t": "Presse canadienne – Canada sanctionne Martelly et deux ex-Premiers ministres (nov. 2022)",
+   "u": "https://www.aol.com/canada-sanctions-former-haiti-president-145143487.html",
+   "l": "en"
+  },
+  "stabroek": {
+   "t": "AFP / Stabroek – réactions après les sanctions canadiennes (21 nov. 2022)",
+   "u": "https://www.pressreader.com/guyana/stabroek-news/20221121/281547999891278",
+   "l": "en"
+  },
+  "cbc": {
+   "t": "CBC – les sanctions canadiennes touchent de grands noms",
+   "u": "https://amp.cbc.ca/lite/story/1.6660887",
+   "l": "en"
+  },
+  "hl_lamothe_us": {
+   "t": "HaitiLibre – Lamothe sanctionné par les États-Unis (3 juin 2023)",
+   "u": "https://www.haitilibre.com/en/news-39684-haiti-flash-former-pm-laurent-lamothe-sanctioned-by-the-usa.html",
+   "l": "en"
+  },
+  "hl_lamothe_resp": {
+   "t": "HaitiLibre – déclaration de Laurent Lamothe (4 juin 2023)",
+   "u": "https://www.haitilibre.com/en/news-39691-haiti-flash-statement-of-former-pm-laurent-lamothe-sanctioned-by-the-usa.html",
+   "l": "en"
+  },
+  "nouvelliste_lam": {
+   "t": "Le Nouvelliste – Lamothe sanctionné par les États-Unis (2 juin 2023)",
+   "u": "https://www.lenouvelliste.com/en/article/242662/corruption-laurent-lamothe-sanctionne-par-les-etats-unis-damerique",
+   "l": "en"
+  },
+  "aj_dorce": {
+   "t": "Al Jazeera – Canada sanctionne deux anciens ministres (20 déc. 2022)",
+   "u": "https://www.aljazeera.com/news/2022/12/20/canada-brings-sanctions-against-former-haitian-justice-ministers",
+   "l": "en"
+  },
+  "aol_dorce": {
+   "t": "Miami Herald (via AOL) – deux anciens ministres sanctionnés par le Canada",
+   "u": "https://www.aol.com/two-former-ministers-haiti-current-140837214.html",
+   "l": "en"
+  },
+  "doj_ant1": {
+   "t": "Département de la Justice (É.-U.) – Robert Antoine plaide coupable",
+   "u": "https://justice.gov/opa/pr/former-haitian-government-official-pleads-guilty-conspiracy-commit-money-laundering-foreign",
+   "l": "en"
+  },
+  "doj_ant2": {
+   "t": "Département de la Justice (É.-U.) – Robert Antoine condamné à 48 mois",
+   "u": "https://www.justice.gov/archives/opa/pr/former-haitian-government-official-sentenced-prison-his-role-money-laundering-conspiracy",
+   "l": "en"
+  },
+  "doj_dup1": {
+   "t": "Département de la Justice (É.-U.) – Jean René Duperval reconnu coupable",
+   "u": "https://www.justice.gov/opa/pr/former-haitian-government-official-convicted-miami-role-scheme-launder-bribes-paid",
+   "l": "en"
+  },
+  "doj_dup2": {
+   "t": "Département de la Justice (É.-U.) – Jean René Duperval condamné à neuf ans",
+   "u": "https://www.justice.gov/archives/opa/pr/former-haitian-government-official-sentenced-nine-years-prison-role-scheme-launder-bribes",
+   "l": "en"
+  },
+  "doj_rich": {
+   "t": "Département de la Justice (É.-U.) – plaidoyer d’un dirigeant (cite Patrick Joseph)",
+   "u": "https://www.justice.gov/opa/pr/telecom-executive-pleads-guilty-fcpa-charge-connection-haitian-bribery-scheme",
+   "l": "en"
+  },
+  "cscca1": {
+   "t": "CSCCA – PetroCaribe, rapport 1 (31 janv. 2019)",
+   "u": "https://cscca.gouv.ht/uploads/documents/1748211406_petrocaribe_rapport_1_31_janv_2019l.pdf",
+   "l": "fr"
+  },
+  "cscca2": {
+   "t": "CSCCA – PetroCaribe, rapport 2 (31 mai 2019)",
+   "u": "https://cscca.gouv.ht/uploads/documents/1748211644_petrocaribe_rapport_2_31_mai_2019.pdf",
+   "l": "fr"
+  },
+  "hl_cscca3": {
+   "t": "HaitiLibre – la CSC/CA remet son 3e et dernier rapport",
+   "u": "https://www.haitilibre.com/en/news-31571-haiti-flash-the-csc-submits-its-3rd-and-last-report-on-the-use-of-the-petrocaribe-fund.html",
+   "l": "en"
+  },
+  "hl_agritrans": {
+   "t": "HaitiLibre – Agritrans réagit aux conclusions de la CSC/CA (5 juin 2019)",
+   "u": "https://www.haitilibre.com/en/news-27905-haiti-flash-agritrans-sa-reacts-to-the-allegations-of-the-csc-ca-and-threatens.html",
+   "l": "en"
+  },
+  "hl_cscca_impl": {
+   "t": "HaitiLibre – la CSC/CA et Agritrans / Betexs (1er juin 2019)",
+   "u": "https://www.haitilibre.com/en/news-27879-haiti-petrocaribe-flash-csc-ca-implicates-jovenel-moise-in-a-case-of-embezzlement.html",
+   "l": "en"
+  },
+  "occrp_pc": {
+   "t": "OCCRP – manifestations anticorruption en Haïti (2019)",
+   "u": "https://occrp.org/en/news/anti-corruption-protests-in-haiti-turn-deadly",
+   "l": "en"
+  },
+  "nouv_pc": {
+   "t": "Le Nouvelliste – dossier PetroCaribe : la justice avance prudemment",
+   "u": "https://lenouvelliste.com/en/article/242858/petrocaribe-case-justice-treads-carefully",
+   "l": "en"
+  }
+ },
+ "cases": [
+  {
+   "id": "lambert",
+   "name": {
+    "fr": "Joseph Lambert",
+    "kr": "Joseph Lambert"
+   },
+   "role": {
+    "fr": "Président du Sénat au moment des sanctions (2022)",
+    "kr": "Prezidan Sena a lè sanksyon yo te tonbe (2022)"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2022-11-04",
+      "fr": "4 novembre 2022",
+      "kr": "4 novanm 2022"
+     },
+     "cat": "ca",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Inscrit(e) par le Canada sur la liste des sanctions visant Haïti (partie 1 : rupture grave de la paix et de la sécurité internationales). Motif officiel : élites politiques accusées d’apporter un soutien financier et opérationnel illicite à des gangs armés.",
+     "kr": "Kanada mete l sou lis sanksyon li yo pou Ayiti (pati 1: ruptur grav lapè ak sekirite entènasyonal). Rezon ofisyèl: elit politik yo akize bay gang ame yo sipò finansye ak operasyonèl ilegal.",
+     "s": [
+      "ca_nr1104",
+      "ca_sched"
+     ]
+    },
+    {
+     "d": {
+      "k": "2022-11-04",
+      "fr": "4 novembre 2022",
+      "kr": "4 novanm 2022"
+     },
+     "cat": "us",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Sanctionné par le Trésor américain (OFAC, décret 14059) pour trafic de drogue présumé. Le département d’État le désigne aussi pour « corruption importante » et violation grave des droits humains (interdiction de visa).",
+     "kr": "Trezò ameriken an (OFAC, dekrè 14059) sanksyone l pou trafik dwòg. Depatman Deta a deziyen l tou pou « kowonpi enpòtan » ak vyolasyon grav dwa moun (entèdiksyon vizas).",
+     "s": [
+      "ofac_1104",
+      "upi_lambert",
+      "pbs_ap"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Mesures administratives (États-Unis, Canada) : aucune condamnation judiciaire n’apparaît dans les sources consultées. Les porte-parole n’avaient pas répondu aux premières demandes de commentaire (AP).",
+    "kr": "Se mezi administratif (Etazini, Kanada): pa gen kondanasyon jidisyè nan sous nou te konsilte yo. Pòtparòl yo pa t ankò reponn premye demann kòmantè yo (AP)."
+   },
+   "cats": [
+    "ca",
+    "us"
+   ],
+   "st": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "latortue",
+   "name": {
+    "fr": "Youri Latortue",
+    "kr": "Youri Latortue"
+   },
+   "role": {
+    "fr": "Ancien sénateur ; président du Sénat de 2017 à 2018 (selon VOA)",
+    "kr": "Ansyen senatè; prezidan Sena a de 2017 a 2018 (dapre VOA)"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2022-11-04",
+      "fr": "4 novembre 2022",
+      "kr": "4 novanm 2022"
+     },
+     "cat": "ca",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Inscrit(e) par le Canada sur la liste des sanctions visant Haïti (partie 1 : rupture grave de la paix et de la sécurité internationales). Motif officiel : élites politiques accusées d’apporter un soutien financier et opérationnel illicite à des gangs armés.",
+     "kr": "Kanada mete l sou lis sanksyon li yo pou Ayiti (pati 1: ruptur grav lapè ak sekirite entènasyonal). Rezon ofisyèl: elit politik yo akize bay gang ame yo sipò finansye ak operasyonèl ilegal.",
+     "s": [
+      "ca_nr1104",
+      "ca_sched"
+     ]
+    },
+    {
+     "d": {
+      "k": "2022-11-04",
+      "fr": "4 novembre 2022",
+      "kr": "4 novanm 2022"
+     },
+     "cat": "us",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Sanctionné par le Trésor américain (OFAC, décret 14059) : accusé d’avoir facilité le trafic de cocaïne de la Colombie vers Haïti et d’avoir fait commettre des violences.",
+     "kr": "Trezò ameriken an (OFAC, dekrè 14059) sanksyone l: yo akize l te fasilite trafik kokayin soti Kolonbi pou Ayiti e te mande lòt moun komèt vyolans.",
+     "s": [
+      "ofac_1104",
+      "pbs_ap",
+      "voa_lat"
+     ]
+    },
+    {
+     "d": {
+      "k": "2022-11-05",
+      "fr": "5 novembre 2022",
+      "kr": "5 novanm 2022"
+     },
+     "cat": "resp",
+     "st": [
+      2
+     ],
+     "fr": "Rejette les accusations américano-canadiennes ; dit qu’il se défendra par la loi et la vérité.",
+     "kr": "Li rejte akizasyon ameriken ak kanadyen yo; li di l ap defann tèt li ak lalwa ak verite a.",
+     "s": [
+      "hl_lat"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Le Canada dit avoir « des raisons de croire » : il s’agit d’une mesure administrative, pas d’un jugement. Aucune condamnation liée à cette inscription n’apparaît dans les sources consultées.",
+    "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
+   },
+   "cats": [
+    "ca",
+    "us"
+   ],
+   "st": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "celestin",
+   "name": {
+    "fr": "Rony Célestin",
+    "kr": "Rony Célestin"
+   },
+   "role": {
+    "fr": "Sénateur du Plateau central (2022)",
+    "kr": "Senatè Plato Santral (2022)"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2022-11-17",
+      "fr": "17 novembre 2022",
+      "kr": "17 novanm 2022"
+     },
+     "cat": "ca",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Inscrit(e) par le Canada sur la liste des sanctions visant Haïti (partie 1 : rupture grave de la paix et de la sécurité internationales). Motif officiel : auraient utilisé leur position d’officiel pour protéger ou soutenir des gangs criminels, notamment par le blanchiment d’argent et d’autres actes de corruption. Règlement en vigueur le 17 novembre 2022 ; annonces publiques les 19 et 20 novembre.",
+     "kr": "Kanada mete l sou lis sanksyon li yo pou Ayiti (pati 1: ruptur grav lapè ak sekirite entènasyonal). Rezon ofisyèl: yo ta sèvi ak pozisyon yo kòm ofisyèl pou pwoteje oswa sipòte gang kriminèl, sitou atravè blanchi lajan ak lòt aksyon kowonpi. Règleman an antre an vigè 17 novanm 2022; anons piblik yo te fèt 19 ak 20 novanm.",
+     "s": [
+      "ca_231",
+      "voa_cel",
+      "ca_sched"
+     ]
+    },
+    {
+     "d": {
+      "k": "2022-12-02",
+      "fr": "2 décembre 2022",
+      "kr": "2 desanm 2022"
+     },
+     "cat": "us",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Sanctionné par le Trésor américain (OFAC, décret 14059), dans un communiqué titré « sanctions contre des politiciens haïtiens corrompus pour trafic de drogue ».",
+     "kr": "Trezò ameriken an (OFAC, dekrè 14059) sanksyone l, nan yon kominike ki rele « sanksyon kont politisyen ayisyen kowonpi pou trafik dwòg ».",
+     "s": [
+      "ofac_1202",
+      "aol_cel"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Le Canada dit avoir « des raisons de croire » : il s’agit d’une mesure administrative, pas d’un jugement. Aucune condamnation liée à cette inscription n’apparaît dans les sources consultées.",
+    "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
+   },
+   "cats": [
+    "ca",
+    "us"
+   ],
+   "st": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "martelly",
+   "name": {
+    "fr": "Michel Martelly",
+    "kr": "Michel Martelly"
+   },
+   "role": {
+    "fr": "Ancien président d’Haïti (2011-2016)",
+    "kr": "Ansyen prezidan Ayiti (2011-2016)"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2022-11-17",
+      "fr": "17 novembre 2022",
+      "kr": "17 novanm 2022"
+     },
+     "cat": "ca",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Inscrit(e) par le Canada sur la liste des sanctions visant Haïti (partie 1 : rupture grave de la paix et de la sécurité internationales). Motif officiel : auraient utilisé leur position d’officiel pour protéger ou soutenir des gangs criminels, notamment par le blanchiment d’argent et d’autres actes de corruption. Règlement en vigueur le 17 novembre 2022 ; annonces publiques les 19 et 20 novembre.",
+     "kr": "Kanada mete l sou lis sanksyon li yo pou Ayiti (pati 1: ruptur grav lapè ak sekirite entènasyonal). Rezon ofisyèl: yo ta sèvi ak pozisyon yo kòm ofisyèl pou pwoteje oswa sipòte gang kriminèl, sitou atravè blanchi lajan ak lòt aksyon kowonpi. Règleman an antre an vigè 17 novanm 2022; anons piblik yo te fèt 19 ak 20 novanm.",
+     "s": [
+      "ca_231",
+      "aol_mart",
+      "cbc",
+      "ca_sched"
+     ]
+    },
+    {
+     "d": {
+      "k": "2022-11-20",
+      "fr": "20 novembre 2022",
+      "kr": "20 novanm 2022"
+     },
+     "cat": "resp",
+     "st": [
+      3
+     ],
+     "fr": "Le Canada l’a inscrit en même temps que deux anciens Premiers ministres. L’AFP et la Presse canadienne n’ont pas pu le joindre pour obtenir sa réaction.",
+     "kr": "Kanada mete l sou lis la an menm tan ak de ansyen premye minis. AFP ak Près kanadyèn pa t ka rive jwenn li pou tande repons li.",
+     "s": [
+      "aol_mart",
+      "stabroek"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Le Canada dit avoir « des raisons de croire » : il s’agit d’une mesure administrative, pas d’un jugement. Aucune condamnation liée à cette inscription n’apparaît dans les sources consultées.",
+    "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
+   },
+   "cats": [
+    "ca"
+   ],
+   "st": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "lamothe",
+   "name": {
+    "fr": "Laurent Lamothe",
+    "kr": "Laurent Lamothe"
+   },
+   "role": {
+    "fr": "Ancien Premier ministre (2012-2014)",
+    "kr": "Ansyen premye minis (2012-2014)"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2022-11-17",
+      "fr": "17 novembre 2022",
+      "kr": "17 novanm 2022"
+     },
+     "cat": "ca",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Inscrit(e) par le Canada sur la liste des sanctions visant Haïti (partie 1 : rupture grave de la paix et de la sécurité internationales). Motif officiel : auraient utilisé leur position d’officiel pour protéger ou soutenir des gangs criminels, notamment par le blanchiment d’argent et d’autres actes de corruption. Règlement en vigueur le 17 novembre 2022 ; annonces publiques les 19 et 20 novembre.",
+     "kr": "Kanada mete l sou lis sanksyon li yo pou Ayiti (pati 1: ruptur grav lapè ak sekirite entènasyonal). Rezon ofisyèl: yo ta sèvi ak pozisyon yo kòm ofisyèl pou pwoteje oswa sipòte gang kriminèl, sitou atravè blanchi lajan ak lòt aksyon kowonpi. Règleman an antre an vigè 17 novanm 2022; anons piblik yo te fèt 19 ak 20 novanm.",
+     "s": [
+      "ca_231",
+      "aol_mart",
+      "ca_sched"
+     ]
+    },
+    {
+     "d": {
+      "k": "2023-06-02",
+      "fr": "2 juin 2023",
+      "kr": "2 jen 2023"
+     },
+     "cat": "us",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Désigné par le département d’État américain (article 7031(c)) pour implication dans une « corruption importante » : l’entrée aux États-Unis lui est interdite. Selon la presse haïtienne, le département d’État l’accuse d’avoir détourné au moins 60 millions de dollars du fonds PetroCaribe à des fins personnelles.",
+     "kr": "Depatman Deta ameriken an deziyen l (atik 7031(c)) pou patisipasyon nan « kowonpi enpòtan »: li entèdi nan Etazini. Dapre laprès ayisyen an, depatman Deta a akize l te detounen omwen 60 milyon dola nan fon PetroCaribe pou pwòp benefis li.",
+     "s": [
+      "hl_lamothe_us",
+      "nouvelliste_lam",
+      "cmc_bodeau"
+     ]
+    },
+    {
+     "d": {
+      "k": "2022-11-20",
+      "fr": "20 novembre 2022",
+      "kr": "20 novanm 2022"
+     },
+     "cat": "resp",
+     "st": [
+      2
+     ],
+     "fr": "Qualifie l’annonce canadienne de fausse nouvelle et rappelle avoir demandé publiquement une intervention étrangère contre les gangs.",
+     "kr": "Li di anons Kanada a se fo nouvèl, e li raple li te mande piblikman yon entèvansyon etranje kont gang yo.",
+     "s": [
+      "stabroek"
+     ]
+    },
+    {
+     "d": {
+      "k": "2023-06-03",
+      "fr": "3 juin 2023",
+      "kr": "3 jen 2023"
+     },
+     "cat": "resp",
+     "st": [
+      2
+     ],
+     "fr": "Rejette « avec véhémence » la désignation américaine : elle ne reposerait pas sur des preuves factuelles mais sur des ouï-dire ; il annonce vouloir utiliser tous les recours juridiques pour laver son nom.",
+     "kr": "Li rejte avèk fòs dezyiyasyon ameriken an: li di l pa baze sou prèv reyèl men sou radyo-twotwa; li anonse l ap itilize tout rekou jiridik pou netwaye non li.",
+     "s": [
+      "hl_lamothe_resp"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Dans les sources consultées : mesures administratives, pas de condamnation. Le lien avec PetroCaribe est affirmé par la désignation américaine, contesté par l’intéressé (voir le dossier PetroCaribe).",
+    "kr": "Nan sous nou te konsilte yo: mezi administratif, pa gen kondanasyon. Lyen ak PetroCaribe a se dezyiyasyon ameriken an ki afime l, moun nan diskite l (gade dosye PetroCaribe)."
+   },
+   "cats": [
+    "ca",
+    "us"
+   ],
+   "st": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "fourcand",
+   "name": {
+    "fr": "Hervé Fourcand",
+    "kr": "Hervé Fourcand"
+   },
+   "role": {
+    "fr": "Ancien sénateur",
+    "kr": "Ansyen senatè"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2022-11-17",
+      "fr": "17 novembre 2022",
+      "kr": "17 novanm 2022"
+     },
+     "cat": "ca",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Inscrit(e) par le Canada sur la liste des sanctions visant Haïti (partie 1 : rupture grave de la paix et de la sécurité internationales). Motif officiel : auraient utilisé leur position d’officiel pour protéger ou soutenir des gangs criminels, notamment par le blanchiment d’argent et d’autres actes de corruption. Règlement en vigueur le 17 novembre 2022 ; annonces publiques les 19 et 20 novembre.",
+     "kr": "Kanada mete l sou lis sanksyon li yo pou Ayiti (pati 1: ruptur grav lapè ak sekirite entènasyonal). Rezon ofisyèl: yo ta sèvi ak pozisyon yo kòm ofisyèl pou pwoteje oswa sipòte gang kriminèl, sitou atravè blanchi lajan ak lòt aksyon kowonpi. Règleman an antre an vigè 17 novanm 2022; anons piblik yo te fèt 19 ak 20 novanm.",
+     "s": [
+      "ca_231",
+      "voa_cel",
+      "ca_sched"
+     ]
+    },
+    {
+     "d": {
+      "k": "2022-12-02",
+      "fr": "2 décembre 2022",
+      "kr": "2 desanm 2022"
+     },
+     "cat": "us",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Sanctionné par le Trésor américain (OFAC, décret 14059), même communiqué que Rony Célestin : « sanctions contre des politiciens haïtiens corrompus pour trafic de drogue ».",
+     "kr": "Trezò ameriken an (OFAC, dekrè 14059) sanksyone l, menm kominike ak Rony Célestin: « sanksyon kont politisyen ayisyen kowonpi pou trafik dwòg ».",
+     "s": [
+      "ofac_1202",
+      "aol_cel"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Le Canada dit avoir « des raisons de croire » : il s’agit d’une mesure administrative, pas d’un jugement. Aucune condamnation liée à cette inscription n’apparaît dans les sources consultées.",
+    "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
+   },
+   "cats": [
+    "ca",
+    "us"
+   ],
+   "st": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "bodeau",
+   "name": {
+    "fr": "Gary Bodeau",
+    "kr": "Gary Bodeau"
+   },
+   "role": {
+    "fr": "Ancien président de la Chambre des députés",
+    "kr": "Ansyen prezidan Chanm depite yo"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2022-11-17",
+      "fr": "17 novembre 2022",
+      "kr": "17 novanm 2022"
+     },
+     "cat": "ca",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Inscrit(e) par le Canada sur la liste des sanctions visant Haïti (partie 1 : rupture grave de la paix et de la sécurité internationales). Motif officiel : auraient utilisé leur position d’officiel pour protéger ou soutenir des gangs criminels, notamment par le blanchiment d’argent et d’autres actes de corruption. Règlement en vigueur le 17 novembre 2022 ; annonces publiques les 19 et 20 novembre.",
+     "kr": "Kanada mete l sou lis sanksyon li yo pou Ayiti (pati 1: ruptur grav lapè ak sekirite entènasyonal). Rezon ofisyèl: yo ta sèvi ak pozisyon yo kòm ofisyèl pou pwoteje oswa sipòte gang kriminèl, sitou atravè blanchi lajan ak lòt aksyon kowonpi. Règleman an antre an vigè 17 novanm 2022; anons piblik yo te fèt 19 ak 20 novanm.",
+     "s": [
+      "ca_231",
+      "voa_cel",
+      "ca_sched"
+     ]
+    },
+    {
+     "d": {
+      "k": "2023-04-05",
+      "fr": "5 avril 2023",
+      "kr": "5 avril 2023"
+     },
+     "cat": "us",
+     "st": [
+      0,
+      4
+     ],
+     "fr": "Sanctionné par le Trésor américain (OFAC) le 5 avril 2023, d’après la dépêche CMC. Le décret exact et le motif détaillé sont à vérifier sur le communiqué du Trésor.",
+     "kr": "Trezò ameriken an (OFAC) sanksyone l 5 avril 2023, dapre depèch CMC a. Dekrè egzak la ak rezon detaye a pou verifye sou kominike Trezò a.",
+     "s": [
+      "cmc_bodeau"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Le Canada dit avoir « des raisons de croire » : il s’agit d’une mesure administrative, pas d’un jugement. Aucune condamnation liée à cette inscription n’apparaît dans les sources consultées.",
+    "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
+   },
+   "cats": [
+    "ca",
+    "us"
+   ],
+   "st": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "id": "ceant",
+   "name": {
+    "fr": "Jean-Henry Céant",
+    "kr": "Jean-Henry Céant"
+   },
+   "role": {
+    "fr": "Ancien Premier ministre",
+    "kr": "Ansyen premye minis"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2022-11-17",
+      "fr": "17 novembre 2022",
+      "kr": "17 novanm 2022"
+     },
+     "cat": "ca",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Inscrit(e) par le Canada sur la liste des sanctions visant Haïti (partie 1 : rupture grave de la paix et de la sécurité internationales). Motif officiel : auraient utilisé leur position d’officiel pour protéger ou soutenir des gangs criminels, notamment par le blanchiment d’argent et d’autres actes de corruption. Règlement en vigueur le 17 novembre 2022 ; annonces publiques les 19 et 20 novembre.",
+     "kr": "Kanada mete l sou lis sanksyon li yo pou Ayiti (pati 1: ruptur grav lapè ak sekirite entènasyonal). Rezon ofisyèl: yo ta sèvi ak pozisyon yo kòm ofisyèl pou pwoteje oswa sipòte gang kriminèl, sitou atravè blanchi lajan ak lòt aksyon kowonpi. Règleman an antre an vigè 17 novanm 2022; anons piblik yo te fèt 19 ak 20 novanm.",
+     "s": [
+      "ca_231",
+      "aol_mart",
+      "ca_sched"
+     ]
+    },
+    {
+     "d": {
+      "k": "2022-11-20",
+      "fr": "20 novembre 2022",
+      "kr": "20 novanm 2022"
+     },
+     "cat": "resp",
+     "st": [
+      2
+     ],
+     "fr": "Dit avoir été « désagréablement surpris », parle d’une nouvelle tentative d’assassinat de son personnage et affirme avoir mobilisé des avocats en Haïti et au Canada.",
+     "kr": "Li di li te « sezi nan move sans », li pale de yon lòt tantativ asasina sou repitasyon li, e li di li mande avoka an Ayiti ak nan Kanada.",
+     "s": [
+      "aol_mart"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Le Canada dit avoir « des raisons de croire » : il s’agit d’une mesure administrative, pas d’un jugement. Aucune condamnation liée à cette inscription n’apparaît dans les sources consultées.",
+    "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
+   },
+   "cats": [
+    "ca"
+   ],
+   "st": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "bigio",
+   "name": {
+    "fr": "Gilbert Bigio",
+    "kr": "Gilbert Bigio"
+   },
+   "role": {
+    "fr": "Homme d’affaires de premier plan (selon le gouvernement canadien)",
+    "kr": "Biznisman enpòtan (dapre gouvènman kanadyen an)"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2022-12-05",
+      "fr": "5 décembre 2022",
+      "kr": "5 desanm 2022"
+     },
+     "cat": "ca",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Inscrit(e) par le Canada sur la liste des sanctions visant Haïti (partie 1 : rupture grave de la paix et de la sécurité internationales). Motif officiel : auraient utilisé leur statut d’élite économique pour protéger et permettre les activités de gangs armés, notamment par le blanchiment d’argent et d’autres actes de corruption.",
+     "kr": "Kanada mete l sou lis sanksyon li yo pou Ayiti (pati 1: ruptur grav lapè ak sekirite entènasyonal). Rezon ofisyèl: yo ta sèvi ak estati yo kòm elit ekonomik pou pwoteje e pèmèt aktivite gang ame yo, sitou atravè blanchi lajan ak lòt aksyon kowonpi.",
+     "s": [
+      "ca_nr1205",
+      "aj_dorce",
+      "ca_sched"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Le Canada dit avoir « des raisons de croire » : il s’agit d’une mesure administrative, pas d’un jugement. Aucune condamnation liée à cette inscription n’apparaît dans les sources consultées.",
+    "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
+   },
+   "cats": [
+    "ca"
+   ],
+   "st": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "deeb",
+   "name": {
+    "fr": "Reynold Deeb",
+    "kr": "Reynold Deeb"
+   },
+   "role": {
+    "fr": "Homme d’affaires de premier plan (selon le gouvernement canadien)",
+    "kr": "Biznisman enpòtan (dapre gouvènman kanadyen an)"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2022-12-05",
+      "fr": "5 décembre 2022",
+      "kr": "5 desanm 2022"
+     },
+     "cat": "ca",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Inscrit(e) par le Canada sur la liste des sanctions visant Haïti (partie 1 : rupture grave de la paix et de la sécurité internationales). Motif officiel : auraient utilisé leur statut d’élite économique pour protéger et permettre les activités de gangs armés, notamment par le blanchiment d’argent et d’autres actes de corruption.",
+     "kr": "Kanada mete l sou lis sanksyon li yo pou Ayiti (pati 1: ruptur grav lapè ak sekirite entènasyonal). Rezon ofisyèl: yo ta sèvi ak estati yo kòm elit ekonomik pou pwoteje e pèmèt aktivite gang ame yo, sitou atravè blanchi lajan ak lòt aksyon kowonpi.",
+     "s": [
+      "ca_nr1205",
+      "ca_sched"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Le Canada dit avoir « des raisons de croire » : il s’agit d’une mesure administrative, pas d’un jugement. Aucune condamnation liée à cette inscription n’apparaît dans les sources consultées.",
+    "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
+   },
+   "cats": [
+    "ca"
+   ],
+   "st": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "abdallah",
+   "name": {
+    "fr": "Sherif Abdallah",
+    "kr": "Sherif Abdallah"
+   },
+   "role": {
+    "fr": "Homme d’affaires de premier plan (selon le gouvernement canadien)",
+    "kr": "Biznisman enpòtan (dapre gouvènman kanadyen an)"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2022-12-05",
+      "fr": "5 décembre 2022",
+      "kr": "5 desanm 2022"
+     },
+     "cat": "ca",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Inscrit(e) par le Canada sur la liste des sanctions visant Haïti (partie 1 : rupture grave de la paix et de la sécurité internationales). Motif officiel : auraient utilisé leur statut d’élite économique pour protéger et permettre les activités de gangs armés, notamment par le blanchiment d’argent et d’autres actes de corruption.",
+     "kr": "Kanada mete l sou lis sanksyon li yo pou Ayiti (pati 1: ruptur grav lapè ak sekirite entènasyonal). Rezon ofisyèl: yo ta sèvi ak estati yo kòm elit ekonomik pou pwoteje e pèmèt aktivite gang ame yo, sitou atravè blanchi lajan ak lòt aksyon kowonpi.",
+     "s": [
+      "ca_nr1205",
+      "ca_sched"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Le Canada dit avoir « des raisons de croire » : il s’agit d’une mesure administrative, pas d’un jugement. Aucune condamnation liée à cette inscription n’apparaît dans les sources consultées.",
+    "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
+   },
+   "cats": [
+    "ca"
+   ],
+   "st": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "dorce",
+   "name": {
+    "fr": "Berto Dorcé",
+    "kr": "Berto Dorcé"
+   },
+   "role": {
+    "fr": "Ancien ministre de la Justice (gouvernement Ariel Henry)",
+    "kr": "Ansyen minis Jistis (gouvènman Ariel Henry)"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2022-12-20",
+      "fr": "20 décembre 2022",
+      "kr": "20 desanm 2022"
+     },
+     "cat": "ca",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Inscrit(e) par le Canada sur la liste des sanctions visant Haïti (partie 2 : actes de corruption importants). Motif officiel : auraient utilisé leur statut d’élites pour protéger et permettre les activités de gangs armés, notamment par le blanchiment d’argent et d’autres actes de corruption.",
+     "kr": "Kanada mete l sou lis sanksyon li yo pou Ayiti (pati 2: aksyon kowonpi enpòtan). Rezon ofisyèl: yo ta sèvi ak estati yo kòm elit pou pwoteje e pèmèt aktivite gang ame yo, sitou atravè blanchi lajan ak lòt aksyon kowonpi.",
+     "s": [
+      "ca_nr1220",
+      "aj_dorce",
+      "aol_dorce",
+      "ca_sched"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Le Canada dit avoir « des raisons de croire » : il s’agit d’une mesure administrative, pas d’un jugement. Aucune condamnation liée à cette inscription n’apparaît dans les sources consultées.",
+    "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
+   },
+   "cats": [
+    "ca"
+   ],
+   "st": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "quitel",
+   "name": {
+    "fr": "Liszt Quitel",
+    "kr": "Liszt Quitel"
+   },
+   "role": {
+    "fr": "Ancien ministre de l’Intérieur (et ancien ministre de la Justice)",
+    "kr": "Ansyen minis Entèryè (e ansyen minis Jistis)"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2022-12-20",
+      "fr": "20 décembre 2022",
+      "kr": "20 desanm 2022"
+     },
+     "cat": "ca",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Inscrit(e) par le Canada sur la liste des sanctions visant Haïti (partie 2 : actes de corruption importants). Motif officiel : auraient utilisé leur statut d’élites pour protéger et permettre les activités de gangs armés, notamment par le blanchiment d’argent et d’autres actes de corruption.",
+     "kr": "Kanada mete l sou lis sanksyon li yo pou Ayiti (pati 2: aksyon kowonpi enpòtan). Rezon ofisyèl: yo ta sèvi ak estati yo kòm elit pou pwoteje e pèmèt aktivite gang ame yo, sitou atravè blanchi lajan ak lòt aksyon kowonpi.",
+     "s": [
+      "ca_nr1220",
+      "aj_dorce",
+      "aol_dorce",
+      "ca_sched"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Le Canada dit avoir « des raisons de croire » : il s’agit d’une mesure administrative, pas d’un jugement. Aucune condamnation liée à cette inscription n’apparaît dans les sources consultées.",
+    "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
+   },
+   "cats": [
+    "ca"
+   ],
+   "st": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "belizaire",
+   "name": {
+    "fr": "Arnel Bélizaire",
+    "kr": "Arnel Bélizaire"
+   },
+   "role": {
+    "fr": "Ancien député",
+    "kr": "Ansyen depite"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2023-01-13",
+      "fr": "13 janvier 2023",
+      "kr": "13 janvye 2023"
+     },
+     "cat": "ca",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Inscrit(e) par le Canada sur la liste des sanctions visant Haïti (partie 2 : actes de corruption importants). Motif officiel : auraient utilisé leur statut d’élites pour protéger et permettre les activités de gangs armés, y compris par le trafic de drogue et d’autres actes de corruption.",
+     "kr": "Kanada mete l sou lis sanksyon li yo pou Ayiti (pati 2: aksyon kowonpi enpòtan). Rezon ofisyèl: yo ta sèvi ak estati yo kòm elit pou pwoteje e pèmèt aktivite gang ame yo, tankou nan trafik dwòg ak lòt aksyon kowonpi.",
+     "s": [
+      "ca_nr0113",
+      "aj_belizaire",
+      "ca_sched"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Le Canada dit avoir « des raisons de croire » : il s’agit d’une mesure administrative, pas d’un jugement. Aucune condamnation liée à cette inscription n’apparaît dans les sources consultées.",
+    "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
+   },
+   "cats": [
+    "ca"
+   ],
+   "st": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "saintremy",
+   "name": {
+    "fr": "Charles Saint-Rémy",
+    "kr": "Charles Saint-Rémy"
+   },
+   "role": {
+    "fr": "Homme d’affaires, associé de Michel Martelly (selon le gouvernement canadien)",
+    "kr": "Biznisman, asosye Michel Martelly (dapre gouvènman kanadyen an)"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2023-01-13",
+      "fr": "13 janvier 2023",
+      "kr": "13 janvye 2023"
+     },
+     "cat": "ca",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Inscrit(e) par le Canada sur la liste des sanctions visant Haïti (partie 2 : actes de corruption importants). Motif officiel : auraient utilisé leur statut d’élites pour protéger et permettre les activités de gangs armés, y compris par le trafic de drogue et d’autres actes de corruption.",
+     "kr": "Kanada mete l sou lis sanksyon li yo pou Ayiti (pati 2: aksyon kowonpi enpòtan). Rezon ofisyèl: yo ta sèvi ak estati yo kòm elit pou pwoteje e pèmèt aktivite gang ame yo, tankou nan trafik dwòg ak lòt aksyon kowonpi.",
+     "s": [
+      "ca_nr0113",
+      "aj_belizaire",
+      "cbc",
+      "ca_sched"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Le Canada dit avoir « des raisons de croire » : il s’agit d’une mesure administrative, pas d’un jugement. Aucune condamnation liée à cette inscription n’apparaît dans les sources consultées.",
+    "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
+   },
+   "cats": [
+    "ca"
+   ],
+   "st": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "privert",
+   "name": {
+    "fr": "Jocelerme Privert",
+    "kr": "Jocelerme Privert"
+   },
+   "role": {
+    "fr": "Ancien président provisoire d’Haïti",
+    "kr": "Ansyen prezidan pwovizwa Ayiti"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2023-02-14",
+      "fr": "14 février 2023",
+      "kr": "14 fevriye 2023"
+     },
+     "cat": "ca",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Inscrit(e) par le Canada sur la liste des sanctions visant Haïti (partie 2 : actes de corruption importants). Motif officiel : auraient commis des actes de corruption importants et auraient des liens établis avec des gangs criminels (analyse d’impact publiée à la Gazette).",
+     "kr": "Kanada mete l sou lis sanksyon li yo pou Ayiti (pati 2: aksyon kowonpi enpòtan). Rezon ofisyèl: yo ta fè aksyon kowonpi enpòtan e yo ta gen lyen etabli ak gang kriminèl (analiz enpak ki pibliye nan Gazèt la).",
+     "s": [
+      "ca_25",
+      "ca_nr0615",
+      "ca_sched"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Le Canada dit avoir « des raisons de croire » : il s’agit d’une mesure administrative, pas d’un jugement. Aucune condamnation liée à cette inscription n’apparaît dans les sources consultées.",
+    "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
+   },
+   "cats": [
+    "ca"
+   ],
+   "st": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "succar",
+   "name": {
+    "fr": "Salim Succar",
+    "kr": "Salim Succar"
+   },
+   "role": {
+    "fr": "Fonctions exactes à sourcer (le gouvernement canadien le classe parmi l’élite politique et économique)",
+    "kr": "Fonksyon egzak yo pou verifye (gouvènman kanadyen an klase l nan elit politik ak ekonomik la)"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2023-02-14",
+      "fr": "14 février 2023",
+      "kr": "14 fevriye 2023"
+     },
+     "cat": "ca",
+     "st": [
+      0,
+      1,
+      4
+     ],
+     "fr": "Inscrit(e) par le Canada sur la liste des sanctions visant Haïti (partie 2 : actes de corruption importants). Motif officiel : auraient commis des actes de corruption importants et auraient des liens établis avec des gangs criminels (analyse d’impact publiée à la Gazette).",
+     "kr": "Kanada mete l sou lis sanksyon li yo pou Ayiti (pati 2: aksyon kowonpi enpòtan). Rezon ofisyèl: yo ta fè aksyon kowonpi enpòtan e yo ta gen lyen etabli ak gang kriminèl (analiz enpak ki pibliye nan Gazèt la).",
+     "s": [
+      "ca_25",
+      "ca_sched"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Le Canada dit avoir « des raisons de croire » : il s’agit d’une mesure administrative, pas d’un jugement. Aucune condamnation liée à cette inscription n’apparaît dans les sources consultées.",
+    "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
+   },
+   "cats": [
+    "ca"
+   ],
+   "st": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "id": "cassy",
+   "name": {
+    "fr": "Nenel Cassy",
+    "kr": "Nenel Cassy"
+   },
+   "role": {
+    "fr": "Fonctions exactes à sourcer (le gouvernement canadien le classe parmi l’élite politique et économique)",
+    "kr": "Fonksyon egzak yo pou verifye (gouvènman kanadyen an klase l nan elit politik ak ekonomik la)"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2023-03-23",
+      "fr": "23 mars 2023",
+      "kr": "23 mas 2023"
+     },
+     "cat": "ca",
+     "st": [
+      0,
+      1,
+      4
+     ],
+     "fr": "Inscrit(e) par le Canada sur la liste des sanctions visant Haïti (partie 2 : actes de corruption importants). Motif officiel : auraient commis des actes de corruption importants et auraient des liens établis avec des gangs criminels (analyse d’impact publiée à la Gazette).",
+     "kr": "Kanada mete l sou lis sanksyon li yo pou Ayiti (pati 2: aksyon kowonpi enpòtan). Rezon ofisyèl: yo ta fè aksyon kowonpi enpòtan e yo ta gen lyen etabli ak gang kriminèl (analiz enpak ki pibliye nan Gazèt la).",
+     "s": [
+      "ca_56",
+      "ca_sched"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Le Canada dit avoir « des raisons de croire » : il s’agit d’une mesure administrative, pas d’un jugement. Aucune condamnation liée à cette inscription n’apparaît dans les sources consultées.",
+    "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
+   },
+   "cats": [
+    "ca"
+   ],
+   "st": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "id": "khawly",
+   "name": {
+    "fr": "Steeve Khawly",
+    "kr": "Steeve Khawly"
+   },
+   "role": {
+    "fr": "Fonctions exactes à sourcer (le gouvernement canadien le classe parmi l’élite politique et économique)",
+    "kr": "Fonksyon egzak yo pou verifye (gouvènman kanadyen an klase l nan elit politik ak ekonomik la)"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2023-03-23",
+      "fr": "23 mars 2023",
+      "kr": "23 mas 2023"
+     },
+     "cat": "ca",
+     "st": [
+      0,
+      1,
+      4
+     ],
+     "fr": "Inscrit(e) par le Canada sur la liste des sanctions visant Haïti (partie 2 : actes de corruption importants). Motif officiel : auraient commis des actes de corruption importants et auraient des liens établis avec des gangs criminels (analyse d’impact publiée à la Gazette).",
+     "kr": "Kanada mete l sou lis sanksyon li yo pou Ayiti (pati 2: aksyon kowonpi enpòtan). Rezon ofisyèl: yo ta fè aksyon kowonpi enpòtan e yo ta gen lyen etabli ak gang kriminèl (analiz enpak ki pibliye nan Gazèt la).",
+     "s": [
+      "ca_56",
+      "ca_sched"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Le Canada dit avoir « des raisons de croire » : il s’agit d’une mesure administrative, pas d’un jugement. Aucune condamnation liée à cette inscription n’apparaît dans les sources consultées.",
+    "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
+   },
+   "cats": [
+    "ca"
+   ],
+   "st": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "id": "delva",
+   "name": {
+    "fr": "Gracia Delva",
+    "kr": "Gracia Delva"
+   },
+   "role": {
+    "fr": "Ancien sénateur",
+    "kr": "Ansyen senatè"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2023-06-13",
+      "fr": "13 juin 2023",
+      "kr": "13 jen 2023"
+     },
+     "cat": "ca",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Inscrit(e) par le Canada sur la liste des sanctions visant Haïti (partie 2 : actes de corruption importants). Motif officiel : anciens politiciens, considérés comme faisant partie de l’élite politique et économique, qui auraient commis des actes de corruption importants et utilisé leur influence pour protéger ou soutenir des gangs.",
+     "kr": "Kanada mete l sou lis sanksyon li yo pou Ayiti (pati 2: aksyon kowonpi enpòtan). Rezon ofisyèl: ansyen politisyen, yo konsidere yo kòm elit politik ak ekonomik, yo ta fè aksyon kowonpi enpòtan e yo ta sèvi ak enfliyans yo pou pwoteje oswa sipòte gang.",
+     "s": [
+      "ca_126",
+      "ca_nr0615",
+      "ca_sched"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Le Canada dit avoir « des raisons de croire » : il s’agit d’une mesure administrative, pas d’un jugement. Aucune condamnation liée à cette inscription n’apparaît dans les sources consultées.",
+    "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
+   },
+   "cats": [
+    "ca"
+   ],
+   "st": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "victor",
+   "name": {
+    "fr": "Prophane Victor",
+    "kr": "Prophane Victor"
+   },
+   "role": {
+    "fr": "Ancien député",
+    "kr": "Ansyen depite"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2023-06-13",
+      "fr": "13 juin 2023",
+      "kr": "13 jen 2023"
+     },
+     "cat": "ca",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Inscrit(e) par le Canada sur la liste des sanctions visant Haïti (partie 2 : actes de corruption importants). Motif officiel : anciens politiciens, considérés comme faisant partie de l’élite politique et économique, qui auraient commis des actes de corruption importants et utilisé leur influence pour protéger ou soutenir des gangs.",
+     "kr": "Kanada mete l sou lis sanksyon li yo pou Ayiti (pati 2: aksyon kowonpi enpòtan). Rezon ofisyèl: ansyen politisyen, yo konsidere yo kòm elit politik ak ekonomik, yo ta fè aksyon kowonpi enpòtan e yo ta sèvi ak enfliyans yo pou pwoteje oswa sipòte gang.",
+     "s": [
+      "ca_126",
+      "ca_nr0615",
+      "ca_sched"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Le Canada dit avoir « des raisons de croire » : il s’agit d’une mesure administrative, pas d’un jugement. Aucune condamnation liée à cette inscription n’apparaît dans les sources consultées.",
+    "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
+   },
+   "cats": [
+    "ca"
+   ],
+   "st": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "braun",
+   "name": {
+    "fr": "Carl Braun",
+    "kr": "Carl Braun"
+   },
+   "role": {
+    "fr": "Banquier, dirigeant d’Unibank (fonction exacte à vérifier : vice-président du conseil ou ancien président, selon les médias)",
+    "kr": "Bankye, dirijan Unibank (fonksyon egzak la pou verifye: vis-prezidan konsèy la oswa ansyen prezidan, dapre medya yo)"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2023-09-20",
+      "fr": "20 septembre 2023",
+      "kr": "20 septanm 2023"
+     },
+     "cat": "ca",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Inscrit(e) par le Canada sur la liste des sanctions visant Haïti (partie 2 : actes de corruption importants). Motif officiel : hommes d’affaires qui auraient commis des actes de corruption importants, notamment par le blanchiment d’argent, l’entrave à la justice et le détournement de fonds publics (texte de la Gazette et pièces du dossier en Cour fédérale).",
+     "kr": "Kanada mete l sou lis sanksyon li yo pou Ayiti (pati 2: aksyon kowonpi enpòtan). Rezon ofisyèl: biznisman ki ta fè aksyon kowonpi enpòtan, sitou atravè blanchi lajan, antrave lajistis ak detounen lajan piblik (tèks Gazèt la ak dokiman dosye Tribinal federal la).",
+     "s": [
+      "ca_192",
+      "ca_nr0921",
+      "hl_3",
+      "ca_sched"
+     ]
+    },
+    {
+     "d": {
+      "k": "2023-09-27",
+      "fr": "27 septembre 2023",
+      "kr": "27 septanm 2023"
+     },
+     "cat": "resp",
+     "st": [
+      2
+     ],
+     "fr": "Dément l’allégation canadienne d’implication dans la violence des gangs (Gleaner).",
+     "kr": "Li demanti akizasyon Kanada a sou patisipasyon nan vyolans gang yo (Gleaner).",
+     "s": [
+      "gleaner_braun"
+     ]
+    },
+    {
+     "d": {
+      "k": "2025-10-10",
+      "fr": "10 octobre 2025",
+      "kr": "10 oktòb 2025"
+     },
+     "cat": "resp",
+     "st": [
+      2
+     ],
+     "fr": "Il a contesté son inscription devant la Cour fédérale du Canada (dossier T-2195-23). Une décision de procédure a été rendue le 10 octobre 2025 (2025 CF 1684). L’issue sur le fond n’a pas été vérifiée ici.",
+     "kr": "Li konteste enskripsyon li devan Tribinal federal Kanada (dosye T-2195-23). Yon desizyon pwosedi te pase 10 oktòb 2025 (2025 FC 1684). Nou pa t verifye rezilta sou fon an isit la.",
+     "s": [
+      "fc_braun"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Le Canada dit avoir « des raisons de croire » : il s’agit d’une mesure administrative, pas d’un jugement. Aucune condamnation liée à cette inscription n’apparaît dans les sources consultées.",
+    "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
+   },
+   "cats": [
+    "ca"
+   ],
+   "st": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "vorbe",
+   "name": {
+    "fr": "Jean Marie Vorbe",
+    "kr": "Jean Marie Vorbe"
+   },
+   "role": {
+    "fr": "Directeur général de Sogener, secteur de l’énergie (selon HaitiLibre)",
+    "kr": "Direktè jeneral Sogener, sektè enèji (dapre HaitiLibre)"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2023-09-20",
+      "fr": "20 septembre 2023",
+      "kr": "20 septanm 2023"
+     },
+     "cat": "ca",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Inscrit(e) par le Canada sur la liste des sanctions visant Haïti (partie 2 : actes de corruption importants). Motif officiel : hommes d’affaires qui auraient commis des actes de corruption importants, notamment par le blanchiment d’argent, l’entrave à la justice et le détournement de fonds publics (texte de la Gazette et pièces du dossier en Cour fédérale).",
+     "kr": "Kanada mete l sou lis sanksyon li yo pou Ayiti (pati 2: aksyon kowonpi enpòtan). Rezon ofisyèl: biznisman ki ta fè aksyon kowonpi enpòtan, sitou atravè blanchi lajan, antrave lajistis ak detounen lajan piblik (tèks Gazèt la ak dokiman dosye Tribinal federal la).",
+     "s": [
+      "ca_192",
+      "ca_nr0921",
+      "hl_3",
+      "ca_sched"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Le Canada dit avoir « des raisons de croire » : il s’agit d’une mesure administrative, pas d’un jugement. Aucune condamnation liée à cette inscription n’apparaît dans les sources consultées.",
+    "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
+   },
+   "cats": [
+    "ca"
+   ],
+   "st": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "acra",
+   "name": {
+    "fr": "Marc Antoine Acra",
+    "kr": "Marc Antoine Acra"
+   },
+   "role": {
+    "fr": "Homme d’affaires, ancien conseiller de Laurent Lamothe (selon HaitiLibre)",
+    "kr": "Biznisman, ansyen konseye Laurent Lamothe (dapre HaitiLibre)"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2023-09-20",
+      "fr": "20 septembre 2023",
+      "kr": "20 septanm 2023"
+     },
+     "cat": "ca",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Inscrit(e) par le Canada sur la liste des sanctions visant Haïti (partie 2 : actes de corruption importants). Motif officiel : hommes d’affaires qui auraient commis des actes de corruption importants, notamment par le blanchiment d’argent, l’entrave à la justice et le détournement de fonds publics (texte de la Gazette et pièces du dossier en Cour fédérale).",
+     "kr": "Kanada mete l sou lis sanksyon li yo pou Ayiti (pati 2: aksyon kowonpi enpòtan). Rezon ofisyèl: biznisman ki ta fè aksyon kowonpi enpòtan, sitou atravè blanchi lajan, antrave lajistis ak detounen lajan piblik (tèks Gazèt la ak dokiman dosye Tribinal federal la).",
+     "s": [
+      "ca_192",
+      "ca_nr0921",
+      "hl_3",
+      "ca_sched"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Le Canada dit avoir « des raisons de croire » : il s’agit d’une mesure administrative, pas d’un jugement. Aucune condamnation liée à cette inscription n’apparaît dans les sources consultées.",
+    "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
+   },
+   "cats": [
+    "ca"
+   ],
+   "st": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "antoine",
+   "name": {
+    "fr": "Robert Antoine",
+    "kr": "Robert Antoine"
+   },
+   "role": {
+    "fr": "Ancien directeur des relations internationales de Haiti Teleco (entreprise publique)",
+    "kr": "Ansyen direktè relasyon entènasyonal Haiti Teleco (konpayi leta)"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2010-03-12",
+      "fr": "12 mars 2010",
+      "kr": "12 mas 2010"
+     },
+     "cat": "court",
+     "st": [
+      0
+     ],
+     "fr": "Plaide coupable de complot de blanchiment d’argent liée à un système de pots-de-vin versés par des sociétés américaines de télécommunications. Condamné à 48 mois de prison par un tribunal fédéral de Floride.",
+     "kr": "Li plede koupab pou konplo blanchi lajan ki lye ak yon sistèm pòdeven konpayi telekominikasyon ameriken te peye. Yon tribinal federal Florid kondane l a 48 mwa prizon.",
+     "s": [
+      "doj_ant1",
+      "doj_ant2"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Condamnation prononcée aux États-Unis dans l’affaire Haiti Teleco. Les communiqués du département de la Justice mentionnent aussi « un responsable de l’exécutif haïtien » non nommé : il n’est pas nommé ici.",
+    "kr": "Se kondanasyon ki pwononse Etazini nan dosye Haiti Teleco a. Kominike depatman Jistis la pale tou de « yon responsab egzekitif ayisyen » yo pa nonmen: nou pa nonmen l isit la."
+   },
+   "cats": [
+    "court"
+   ],
+   "st": [
+    0
+   ]
+  },
+  {
+   "id": "duperval",
+   "name": {
+    "fr": "Jean René Duperval",
+    "kr": "Jean René Duperval"
+   },
+   "role": {
+    "fr": "Ancien directeur des relations internationales de Haiti Teleco (juin 2003 – avril 2004)",
+    "kr": "Ansyen direktè relasyon entènasyonal Haiti Teleco (jen 2003 – avril 2004)"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2012-03-12",
+      "fr": "12 mars 2012",
+      "kr": "12 mas 2012"
+     },
+     "cat": "court",
+     "st": [
+      0
+     ],
+     "fr": "Reconnu coupable par un jury de Miami (2 chefs de complot de blanchiment et 19 chefs de blanchiment) pour avoir blanchi environ 500 000 $ de pots-de-vin. Condamné à neuf ans de prison et à la confiscation de 497 331 $.",
+     "kr": "Yon jiri Miami jwenn li koupab (2 chèf konplo blanchi lajan ak 19 chèf blanchi lajan) pou blanchi apeprè 500 000 $ pòdeven. Yo kondane l a nèf ane prizon ak konfiske 497 331 $.",
+     "s": [
+      "doj_dup1",
+      "doj_dup2"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Condamnation prononcée aux États-Unis dans l’affaire Haiti Teleco. Les communiqués du département de la Justice mentionnent aussi « un responsable de l’exécutif haïtien » non nommé : il n’est pas nommé ici.",
+    "kr": "Se kondanasyon ki pwononse Etazini nan dosye Haiti Teleco a. Kominike depatman Jistis la pale tou de « yon responsab egzekitif ayisyen » yo pa nonmen: nou pa nonmen l isit la."
+   },
+   "cats": [
+    "court"
+   ],
+   "st": [
+    0
+   ]
+  },
+  {
+   "id": "pjoseph",
+   "name": {
+    "fr": "Patrick Joseph",
+    "kr": "Patrick Joseph"
+   },
+   "role": {
+    "fr": "Ancien directeur exécutif de Haiti Teleco",
+    "kr": "Ansyen direktè egzekitif Haiti Teleco"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2012-01-01",
+      "fr": "1er janvier 2012",
+      "kr": "1 janvye 2012"
+     },
+     "cat": "court",
+     "st": [
+      0
+     ],
+     "fr": "Plaide coupable d’un chef de complot de blanchiment d’argent (2012, jour et mois à vérifier), selon le département américain de la Justice.",
+     "kr": "Li plede koupab pou yon chèf konplo blanchi lajan (2012, jou ak mwa pou verifye), dapre depatman Jistis ameriken an.",
+     "s": [
+      "doj_rich"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Condamnation prononcée aux États-Unis dans l’affaire Haiti Teleco. Les communiqués du département de la Justice mentionnent aussi « un responsable de l’exécutif haïtien » non nommé : il n’est pas nommé ici.",
+    "kr": "Se kondanasyon ki pwononse Etazini nan dosye Haiti Teleco a. Kominike depatman Jistis la pale tou de « yon responsab egzekitif ayisyen » yo pa nonmen: nou pa nonmen l isit la."
+   },
+   "cats": [
+    "court"
+   ],
+   "st": [
+    0
+   ]
+  },
+  {
+   "id": "petrocaribe",
+   "name": {
+    "fr": "PetroCaribe : les audits de la CSCCA",
+    "kr": "PetroCaribe: odit CSCCA yo"
+   },
+   "role": {
+    "fr": "Fonds issu de l’accord pétrolier avec le Venezuela",
+    "kr": "Fon ki soti nan akò petwòl la ak Venezyela"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2018-02-01",
+      "fr": "1er février 2018",
+      "kr": "1 fevriye 2018"
+     },
+     "cat": "audit",
+     "st": [
+      0
+     ],
+     "fr": "Une résolution du Sénat demande à la Cour supérieure des comptes (CSCCA) d’auditer la gestion du fonds PetroCaribe.",
+     "kr": "Yon rezolisyon Sena mande Kou siperyè kont lan (CSCCA) fè odit jesyon fon PetroCaribe la.",
+     "s": [
+      "cscca1",
+      "cscca2"
+     ]
+    },
+    {
+     "d": {
+      "k": "2019-01-31",
+      "fr": "31 janvier 2019",
+      "kr": "31 janvye 2019"
+     },
+     "cat": "audit",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Premier rapport de la CSCCA : irrégularités relevées dans la mise en œuvre de projets financés par le fonds entre 2008 et 2016, sous plusieurs gouvernements.",
+     "kr": "Premye rapò CSCCA: yo jwenn iregilarite nan mizanwòk pwojè fon an te finanse ant 2008 ak 2016, anba plizyè gouvènman.",
+     "s": [
+      "cscca1"
+     ]
+    },
+    {
+     "d": {
+      "k": "2019-05-31",
+      "fr": "31 mai 2019",
+      "kr": "31 me 2019"
+     },
+     "cat": "audit",
+     "st": [
+      1
+     ],
+     "fr": "Deuxième rapport : la Cour y examine notamment des contrats de 2014 pour des travaux routiers attribués aux sociétés Agritrans (société dont Jovenel Moïse était dirigeant avant son élection, selon les médias) et Betexs. D’après HaitiLibre, ils sont traités aux pages 157-176 et 162-182 du rapport.",
+     "kr": "Dezyèm rapò: Kou a egzamine nan rapò sa a kontra 2014 pou travay wout bay konpayi Agritrans (konpayi Jovenel Moïse te dirije anvan eleksyon li, dapre medya yo) ak Betexs. Dapre HaitiLibre, yo trete yo nan paj 157-176 ak 162-182 rapò a.",
+     "s": [
+      "cscca2",
+      "hl_cscca_impl",
+      "occrp_pc"
+     ]
+    },
+    {
+     "d": {
+      "k": "2019-06-03",
+      "fr": "3 juin 2019",
+      "kr": "3 jen 2019"
+     },
+     "cat": "resp",
+     "st": [
+      2
+     ],
+     "fr": "Agritrans conteste les conclusions : manque de rapport technique du ministère des Travaux publics, Betexs et Agritrans seraient deux entités distinctes, et elle nie avoir reçu deux paiements pour un même travail. Elle se réserve le droit d’agir en justice.",
+     "kr": "Agritrans diskite konklizyon yo: pa gen rapò teknik minis Travay piblik, Betexs ak Agritrans ta se de antite diferan, e li nye li te resevwa de peman pou menm travay la. Li rezève dwa pou l al nan lajistis.",
+     "s": [
+      "hl_agritrans"
+     ]
+    },
+    {
+     "d": {
+      "k": "2020-01-01",
+      "fr": "1er janvier 2020",
+      "kr": "1 janvye 2020"
+     },
+     "cat": "audit",
+     "st": [
+      1,
+      4
+     ],
+     "fr": "Troisième et dernier rapport de la CSCCA (plus de mille pages), qui conclut à des déficiences importantes dans la planification et la mise en œuvre des programmes financés. Date exacte à vérifier.",
+     "kr": "Twazyèm ak dènye rapò CSCCA (plis pase mil paj), ki konkli gen gwo defisyans nan planifikasyon ak mizanwòk pwogram yo te finanse. Dat egzak la pou verifye.",
+     "s": [
+      "hl_cscca3",
+      "nouv_pc"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Un audit relève des irrégularités ; il ne remplace pas un jugement. Dans les sources consultées, aucune décision judiciaire définitive sur le fond n’est établie, et la justice est décrite comme avançant prudemment. L’état actuel des procédures est à vérifier.",
+    "kr": "Yon odit jwenn iregilarite; li pa ranplase yon jijman. Nan sous nou te konsilte yo, pa gen okenn desizyon jidisyè definitif sou fon an, e yo di lajistis ap avanse avèk prekosyon. Eta pwosedi yo kounye a pou verifye."
+   },
+   "cats": [
+    "audit"
+   ],
+   "st": [
+    0,
+    1,
+    2,
+    4
+   ]
+  }
+ ],
+ "cats": [
+  "all",
+  "ca",
+  "us",
+  "court",
+  "audit"
+ ]
+}
