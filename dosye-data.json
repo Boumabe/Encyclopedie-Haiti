@@ -11,12 +11,15 @@
     "Les réponses et démentis sont indiqués quand ils existent dans les sources consultées.",
     "Sources en anglais : résumées et traduites ; le lien renvoie à l’original.",
     "Hors périmètre : chefs de gangs, sanctions pour violations des droits humains ou pour atteinte à la paix sans lien avec la corruption, et dossier de l’assassinat de Jovenel Moïse.",
-    "Liste non exhaustive. Date de vérification : 30 novembre 2026."
+    "Un rapport de l’ULCC est une recommandation de poursuites : il ne vaut pas jugement.",
+    "Ce dossier ne recommande ni ne déconseille aucun candidat ni parti.",
+    "Liste non exhaustive. Date de vérification : 2 décembre 2026."
    ],
    "f": [
     "Tous",
     "Parlementaires",
     "Magistrats",
+    "ULCC et justice haïtienne",
     "Sanctions du Canada",
     "Sanctions des États-Unis",
     "Condamnations",
@@ -57,12 +60,15 @@
     "Nou make repons ak demanti yo lè yo egziste nan sous nou te konsilte yo.",
     "Sous angle yo: nou rezime yo epi tradui yo; lyen an mennen nan orijinal la.",
     "Pa nan dosye sa a: chèf gang, sanksyon pou vyolasyon dwa moun oswa pou atenn lapè san lyen ak kowonpi, ak dosye asasina Jovenel Moïse.",
-    "Lis la pa konplè. Dat verifikasyon: 30 novanm 2026."
+    "Yon rapò ULCC se yon rekòmandasyon pou pouswit: li pa vo yon jijman.",
+    "Dosye sa a pa rekòmande ni pa deskonseye okenn kandida ni pati.",
+    "Lis la pa konplè. Dat verifikasyon: 2 desanm 2026."
    ],
    "f": [
     "Tout",
     "Palmantè",
     "Majistra",
+    "ULCC ak jistis ayisyen",
     "Sanksyon Kanada",
     "Sanksyon Etazini",
     "Kondanasyon",
@@ -353,6 +359,101 @@
    "t": "Miami Herald (via inkl) – ces juges haïtiens pointés du doigt",
    "u": "https://inkl.com/news/they-stole-and-they-freed-criminals-now-these-haiti-judges-are-being-singled-out",
    "l": "en"
+  },
+  "ul_may_hn": {
+   "t": "The Haitian Times – l’ULCC cible trois anciens fonctionnaires (12 mai 2025)",
+   "u": "https://haitiantimes.com/fr/2025/05/12/L'ULCC-cible-trois-anciens-fonctionnaires-du-gouvernement-pour-corruption/",
+   "l": "fr"
+  },
+  "ul_may_gz": {
+   "t": "Gazette Haïti – l’ULCC exige des poursuites contre Vincent, Hédouville, François (mai 2025)",
+   "u": "https://www.gazettehaiti.com/node/12183",
+   "l": "fr"
+  },
+  "ul_may_nat": {
+   "t": "Le National – l’ULCC épingle des hauts fonctionnaires (mai 2025)",
+   "u": "https://www.lenational.org/post_article.php?pol=6391",
+   "l": "fr"
+  },
+  "ul_sep": {
+   "t": "Gazette Haïti – sept rapports remis à la justice (26 sept. 2025)",
+   "u": "https://www.gazettehaiti.com/node/12830",
+   "l": "fr"
+  },
+  "ul_sep2": {
+   "t": "Le Quotidien – l’ULCC remet sept rapports à la justice (sept. 2025)",
+   "u": "https://lequotidiennews.org/haiti-corruption-lulcc-remet-sept-rapports-accablants-a-la-justice-et-appelle-a-limpartialite/",
+   "l": "fr"
+  },
+  "ul_dec_jd": {
+   "t": "Journal la Diaspora – l’ULCC met au jour des dossiers (9 déc. 2025)",
+   "u": "https://journalladiaspora.com/2025/12/09/haiti-lulcc-met-au-jour-des-dossiers-de-corruption-touchant-un-ancien-president-le-fne-lispan-et-lupbas/",
+   "l": "fr"
+  },
+  "ul_dec_gz": {
+   "t": "Gazette Haïti – l’ULCC recommande des poursuites contre Martelly (déc. 2025)",
+   "u": "https://www.gazettehaiti.com/node/13130",
+   "l": "fr"
+  },
+  "ul_dec_h24": {
+   "t": "Hebdo24 – l’ULCC recommande des poursuites contre Michel Martelly (8 déc. 2025)",
+   "u": "https://hebdo24.com/ulcc-poursuites-michel-martelly-fraude-patrimoine/",
+   "l": "fr"
+  },
+  "ul_dec_ted": {
+   "t": "Ted’Actu – fausses déclarations patrimoniales (2 févr. 2026)",
+   "u": "https://tedactu.com/2026/02/02/fausses-declarations-patrimoniales-michel-martelly-sous-la-menace-de-plusieurs-annees-de-prison/",
+   "l": "fr"
+  },
+  "ul_dec_ap": {
+   "t": "AlterPresse – l’ULCC demande des poursuites contre Martelly (9 déc. 2025)",
+   "u": "https://www.alterpresse.org/spip.php?article32498=",
+   "l": "fr"
+  },
+  "rezo_hc": {
+   "t": "Rezo Nòdwès – ULCC affaiblie, dossiers sans issue (12 juill. 2026)",
+   "u": "https://rezonodwes.com/2026/07/haiti-ulcc-affaiblie-par-cpt-dossiers-sans-issue-stephane-vincent-passe-de-la-die-a-la-direction-dune-nouvelle-plateforme-politique/",
+   "l": "fr"
+  },
+  "hn360": {
+   "t": "Horizon 360 – une procédure annulée pour irrégularités majeures (29 mars 2026)",
+   "u": "https://horizon360.news/justice-en-haiti-une-procedure-annulee-pour-irregularites-majeures/",
+   "l": "fr"
+  },
+  "reu_feb25": {
+   "t": "Reuters (via Yahoo) – un tribunal annule la citation des conseillers (20 févr. 2025)",
+   "u": "https://www.yahoo.com/news/haiti-court-throws-summons-top-141302271.html",
+   "l": "en"
+  },
+  "ap_bnc": {
+   "t": "AP (via WTOP) – trois membres du Conseil présidentiel accusés (2 oct. 2024)",
+   "u": "https://wtop.com/world/2024/10/investigators-in-haiti-accuse-three-members-of-transitional-presidential-council-of-corruption",
+   "l": "en"
+  },
+  "star_bnc": {
+   "t": "Reuters (via The Star) – les enquêteurs accusent des responsables de haut rang (3 oct. 2024)",
+   "u": "https://www.thestar.com.my/news/world/2024/10/03/haiti-anti-graft-investigators-accuse-top-ranking-officials-of-corruption",
+   "l": "en"
+  },
+  "mh_bnc": {
+   "t": "Miami Herald (via AOL) – le scandale de pots-de-vin à la BNC",
+   "u": "https://www.aol.com/bank-bribery-scandal-rocking-haiti-181222828.html",
+   "l": "en"
+  },
+  "ap_jun26": {
+   "t": "AP (via ABC) – Smith Augustin entendu par un juge (29 juin 2026)",
+   "u": "https://abcnews.com/International/wireStory/high-profile-politician-haiti-accused-corruption-meets-judge-134318486",
+   "l": "en"
+  },
+  "rndh_pc": {
+   "t": "Rezo Nòdwès – le RNDDH écrit au doyen Sainvil (août 2024)",
+   "u": "https://rezonodwes.com/2024/08/dossier-petrocaribe-le-rnddh-ecrit-au-doyen-bernard-sainvil/",
+   "l": "fr"
+  },
+  "drom_pc": {
+   "t": "Radio TV Dromage – trois rendez-vous manqués avec la justice (2026)",
+   "u": "https://radiotvdromage.com/haiti-les-trois-grands-rendez-vous-manques-avec-la-justice-petrocaribe-26-gangs-et-leurs-chefs-et-le-magnicide-du-7-juillet-2021/",
+   "l": "fr"
   }
  },
  "cases": [
@@ -612,15 +713,52 @@
       "aol_mart",
       "stabroek"
      ]
+    },
+    {
+     "d": {
+      "k": "2025-12-08",
+      "fr": "8 décembre 2025",
+      "kr": "8 desanm 2025"
+     },
+     "cat": "ulcc",
+     "st": [
+      1
+     ],
+     "fr": "Rapport de l’ULCC transmis à la justice : l’unité accuse l’ancien président d’avoir déposé tardivement ses déclarations de patrimoine d’entrée (notariée le 11 juillet 2011) et de sortie (authentifiée le 30 janvier 2018), et d’avoir omis plusieurs comptes bancaires (les chiffres cités varient selon les médias). Elle recommande des poursuites pour fausse déclaration de patrimoine, déclaration incomplète, incohérente et tardive. L’enquête fait suite à une demande de l’organisation Ensemble contre la corruption (sept. 2024).",
+     "kr": "Rapò ULCC ki voye bay lajistis: inite a akize ansyen prezidan an te depoze twò ta deklarasyon patrimwàn antre (notarye 11 jiyè 2011) ak soti (otantifye 30 janvye 2018) li yo, e li te bliye plizyè kont labank (chif medya yo site yo pa menm). Li rekòmande pouswit pou fo deklarasyon patrimwàn, deklarasyon enkonplè, ensistan e an reta. Ankèt la swiv yon demann òganizasyon Ansanm kont kowonpsyon (septanm 2024).",
+     "s": [
+      "ul_dec_ap",
+      "ul_dec_gz",
+      "ul_dec_h24",
+      "ul_dec_ted",
+      "ul_dec_jd"
+     ]
+    },
+    {
+     "d": {
+      "k": "2025-12-08",
+      "fr": "8 décembre 2025",
+      "kr": "8 desanm 2025"
+     },
+     "cat": "resp",
+     "st": [
+      3
+     ],
+     "fr": "Aucune réponse publique de M. Martelly à ce rapport n’a été trouvée dans les sources consultées.",
+     "kr": "Nou pa jwenn okenn repons piblik Mesye Martelly sou rapò sa a nan sous nou te konsilte yo.",
+     "s": [
+      "ul_dec_ap"
+     ]
     }
    ],
    "resp": null,
    "unk": {
-    "fr": "Le Canada dit avoir « des raisons de croire » : il s’agit d’une mesure administrative, pas d’un jugement. Aucune condamnation liée à cette inscription n’apparaît dans les sources consultées.",
-    "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
+    "fr": "Canada : mesure administrative, sans condamnation dans les sources consultées. ULCC : recommandation de poursuites pour fausse déclaration de patrimoine, pas un jugement. D’autres procédures le concernant, hors corruption, ne sont pas traitées ici.",
+    "kr": "Kanada: se yon mezi administratif, pa gen kondanasyon nan sous nou te konsilte yo. ULCC: rekòmandasyon pou pouswit pou fo deklarasyon patrimwàn, se pa yon jijman. Lòt pwosedi ki vize l, ki pa gen rapò ak kowonpsyon, pa trete isit la."
    },
    "cats": [
-    "ca"
+    "ca",
+    "ulcc"
    ],
    "st": [
     0,
@@ -1858,7 +1996,7 @@
       "fr": "1er janvier 2022",
       "kr": "1 janvye 2022"
      },
-     "cat": "audit",
+     "cat": "ulcc",
      "st": [
       1,
       4
@@ -1892,7 +2030,7 @@
       "fr": "3 avril 2023",
       "kr": "3 avril 2023"
      },
-     "cat": "audit",
+     "cat": "ulcc",
      "st": [
       1
      ],
@@ -1926,7 +2064,7 @@
     "kr": "Se yon mezi administratif (dezyiyasyon ameriken) ak ankèt; pa gen kondanasyon nan sous nou te konsilte yo."
    },
    "cats": [
-    "audit",
+    "ulcc",
     "us"
    ],
    "st": [
@@ -1934,6 +2072,691 @@
     1,
     2,
     4
+   ]
+  },
+  {
+   "id": "augustin",
+   "name": {
+    "fr": "Smith Augustin",
+    "kr": "Smith Augustin"
+   },
+   "role": {
+    "fr": "Ancien ambassadeur en République dominicaine ; ancien membre du Conseil présidentiel de transition",
+    "kr": "Ansyen anbasadè Repiblik dominikèn; ansyen manm Konsèy prezidansyèl tranzisyon an"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2024-10-02",
+      "fr": "2 octobre 2024",
+      "kr": "2 oktòb 2024"
+     },
+     "cat": "ulcc",
+     "st": [
+      1
+     ],
+     "fr": "Rapport de l’ULCC : les trois conseillers sont accusés d’avoir exigé plus de 750 000 $ au président de la Banque nationale de crédit (BNC, banque d’État) pour le maintenir à son poste, et d’avoir reçu des avantages sous forme de lignes de crédit (cartes préapprouvées jusqu’à 20 000 $, selon la presse). L’ULCC recommande des poursuites pour abus de fonction, corruption et corruption passive. Le président de la banque, Raoul Pascal Pierre-Louis, est aussi visé ; l’ULCC a demandé son extradition des États-Unis. En juillet 2024, il avait publié une lettre accusant les trois conseillers d’avoir exigé ce pot-de-vin (environ 770 000 $) et disait craindre pour sa sécurité.",
+     "kr": "Rapò ULCC: yo akize twa konseye yo te egzije plis pase 750 000 $ nan men prezidan Bank nasyonal kredi a (BNC, bank leta) pou kenbe l nan pòs li, e yo te resevwa avantaj sou fòm liy kredi (kat ki apwouve davans jiska 20 000 $, dapre laprès). ULCC rekòmande pouswit pou abi fonksyon, kowonpi ak kowonpi pasif. Prezidan bank la, Raoul Pascal Pierre-Louis, vize tou; ULCC mande ekstradisyon li soti Etazini. Nan mwa jiyè 2024, li te pibliye yon lèt kote li akize twa konseye yo te egzije pòdeven sa a (apeprè 770 000 $) e li te di li te pè pou sekirite li.",
+     "s": [
+      "ap_bnc",
+      "star_bnc",
+      "mh_bnc"
+     ]
+    },
+    {
+     "d": {
+      "k": "2024-10-02",
+      "fr": "2 octobre 2024",
+      "kr": "2 oktòb 2024"
+     },
+     "cat": "resp",
+     "st": [
+      2
+     ],
+     "fr": "Les trois conseillers ont rejeté les accusations (AP, Reuters).",
+     "kr": "Twa konseye yo rejte akizasyon yo (AP, Reuters).",
+     "s": [
+      "ap_bnc",
+      "star_bnc"
+     ]
+    },
+    {
+     "d": {
+      "k": "2024-12-00",
+      "fr": "décembre 2024",
+      "kr": "desanm 2024"
+     },
+     "cat": "justice",
+     "st": [
+      0
+     ],
+     "fr": "Le juge d’instruction Benjamin Felisme cite à comparaître Emmanuel Vertilaire, Smith Augustin et Louis Gérald Gilles (Reuters).",
+     "kr": "Jij ensriksyon Benjamin Felisme sitasyon Emmanuel Vertilaire, Smith Augustin ak Louis Gérald Gilles (Reuters).",
+     "s": [
+      "reu_feb25"
+     ]
+    },
+    {
+     "d": {
+      "k": "2025-02-19",
+      "fr": "19 février 2025",
+      "kr": "19 fevriye 2025"
+     },
+     "cat": "justice",
+     "st": [
+      0
+     ],
+     "fr": "La Cour d’appel de Port-au-Prince annule cette citation : elle serait inconstitutionnelle, les trois conseillers ne pouvant être cités par un tribunal ordinaire en raison de leur statut présidentiel (décision rapportée par Le Nouvelliste, selon Reuters).",
+     "kr": "Kou dapèl Pòtoprens anile sitasyon sa a: li t ap anti-konstitisyonèl, paske twa konseye yo pa t ka sitasyone pa yon tribinal òdinè akòz estati prezidansyèl yo (desizyon Le Nouvelliste rapòte, dapre Reuters).",
+     "s": [
+      "reu_feb25"
+     ]
+    },
+    {
+     "d": {
+      "k": "2026-06-29",
+      "fr": "29 juin 2026",
+      "kr": "29 jen 2026"
+     },
+     "cat": "justice",
+     "st": [
+      0
+     ],
+     "fr": "Après la dissolution du Conseil, Smith Augustin est entendu à huis clos par le juge d’instruction. Son avocat dit que l’entretien s’est bien passé et que son client reste disponible pour les autorités (AP).",
+     "kr": "Apre dibaze Konsèy la, jij ensriksyon an tande Smith Augustin an kachèt. Avoka li di randevou a te byen pase e kliyan li a rete disponib pou otorite yo (AP).",
+     "s": [
+      "ap_jun26"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Un rapport de l’ULCC est une recommandation de poursuites. Aucune décision définitive sur le fond n’apparaît dans les sources consultées. Le Conseil présidentiel de transition a depuis été dissous (selon l’AP).",
+    "kr": "Yon rapò ULCC se yon rekòmandasyon pou pouswit. Pa gen okenn desizyon definitif sou fon an nan sous nou te konsilte yo. Konsèy prezidansyèl tranzisyon an gen tan dibaze depi lè sa a (dapre AP)."
+   },
+   "cats": [
+    "ulcc"
+   ],
+   "st": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "gilles",
+   "name": {
+    "fr": "Louis Gérald Gilles",
+    "kr": "Louis Gérald Gilles"
+   },
+   "role": {
+    "fr": "Ancien sénateur ; ancien membre du Conseil présidentiel de transition",
+    "kr": "Ansyen senatè; ansyen manm Konsèy prezidansyèl tranzisyon an"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2024-10-02",
+      "fr": "2 octobre 2024",
+      "kr": "2 oktòb 2024"
+     },
+     "cat": "ulcc",
+     "st": [
+      1
+     ],
+     "fr": "Rapport de l’ULCC : les trois conseillers sont accusés d’avoir exigé plus de 750 000 $ au président de la Banque nationale de crédit (BNC, banque d’État) pour le maintenir à son poste, et d’avoir reçu des avantages sous forme de lignes de crédit (cartes préapprouvées jusqu’à 20 000 $, selon la presse). L’ULCC recommande des poursuites pour abus de fonction, corruption et corruption passive. Le président de la banque, Raoul Pascal Pierre-Louis, est aussi visé ; l’ULCC a demandé son extradition des États-Unis. En juillet 2024, il avait publié une lettre accusant les trois conseillers d’avoir exigé ce pot-de-vin (environ 770 000 $) et disait craindre pour sa sécurité.",
+     "kr": "Rapò ULCC: yo akize twa konseye yo te egzije plis pase 750 000 $ nan men prezidan Bank nasyonal kredi a (BNC, bank leta) pou kenbe l nan pòs li, e yo te resevwa avantaj sou fòm liy kredi (kat ki apwouve davans jiska 20 000 $, dapre laprès). ULCC rekòmande pouswit pou abi fonksyon, kowonpi ak kowonpi pasif. Prezidan bank la, Raoul Pascal Pierre-Louis, vize tou; ULCC mande ekstradisyon li soti Etazini. Nan mwa jiyè 2024, li te pibliye yon lèt kote li akize twa konseye yo te egzije pòdeven sa a (apeprè 770 000 $) e li te di li te pè pou sekirite li.",
+     "s": [
+      "ap_bnc",
+      "star_bnc",
+      "mh_bnc"
+     ]
+    },
+    {
+     "d": {
+      "k": "2024-10-02",
+      "fr": "2 octobre 2024",
+      "kr": "2 oktòb 2024"
+     },
+     "cat": "resp",
+     "st": [
+      2
+     ],
+     "fr": "Les trois conseillers ont rejeté les accusations (AP, Reuters).",
+     "kr": "Twa konseye yo rejte akizasyon yo (AP, Reuters).",
+     "s": [
+      "ap_bnc",
+      "star_bnc"
+     ]
+    },
+    {
+     "d": {
+      "k": "2024-12-00",
+      "fr": "décembre 2024",
+      "kr": "desanm 2024"
+     },
+     "cat": "justice",
+     "st": [
+      0
+     ],
+     "fr": "Le juge d’instruction Benjamin Felisme cite à comparaître Emmanuel Vertilaire, Smith Augustin et Louis Gérald Gilles (Reuters).",
+     "kr": "Jij ensriksyon Benjamin Felisme sitasyon Emmanuel Vertilaire, Smith Augustin ak Louis Gérald Gilles (Reuters).",
+     "s": [
+      "reu_feb25"
+     ]
+    },
+    {
+     "d": {
+      "k": "2025-02-19",
+      "fr": "19 février 2025",
+      "kr": "19 fevriye 2025"
+     },
+     "cat": "justice",
+     "st": [
+      0
+     ],
+     "fr": "La Cour d’appel de Port-au-Prince annule cette citation : elle serait inconstitutionnelle, les trois conseillers ne pouvant être cités par un tribunal ordinaire en raison de leur statut présidentiel (décision rapportée par Le Nouvelliste, selon Reuters).",
+     "kr": "Kou dapèl Pòtoprens anile sitasyon sa a: li t ap anti-konstitisyonèl, paske twa konseye yo pa t ka sitasyone pa yon tribinal òdinè akòz estati prezidansyèl yo (desizyon Le Nouvelliste rapòte, dapre Reuters).",
+     "s": [
+      "reu_feb25"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Un rapport de l’ULCC est une recommandation de poursuites. Aucune décision définitive sur le fond n’apparaît dans les sources consultées. Le Conseil présidentiel de transition a depuis été dissous (selon l’AP).",
+    "kr": "Yon rapò ULCC se yon rekòmandasyon pou pouswit. Pa gen okenn desizyon definitif sou fon an nan sous nou te konsilte yo. Konsèy prezidansyèl tranzisyon an gen tan dibaze depi lè sa a (dapre AP)."
+   },
+   "cats": [
+    "parl",
+    "ulcc"
+   ],
+   "st": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "vertilaire",
+   "name": {
+    "fr": "Emmanuel Vertilaire",
+    "kr": "Emmanuel Vertilaire"
+   },
+   "role": {
+    "fr": "Ancien juge d’instruction ; ancien membre du Conseil présidentiel de transition",
+    "kr": "Ansyen jij ensriksyon; ansyen manm Konsèy prezidansyèl tranzisyon an"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2024-10-02",
+      "fr": "2 octobre 2024",
+      "kr": "2 oktòb 2024"
+     },
+     "cat": "ulcc",
+     "st": [
+      1
+     ],
+     "fr": "Rapport de l’ULCC : les trois conseillers sont accusés d’avoir exigé plus de 750 000 $ au président de la Banque nationale de crédit (BNC, banque d’État) pour le maintenir à son poste, et d’avoir reçu des avantages sous forme de lignes de crédit (cartes préapprouvées jusqu’à 20 000 $, selon la presse). L’ULCC recommande des poursuites pour abus de fonction, corruption et corruption passive. Le président de la banque, Raoul Pascal Pierre-Louis, est aussi visé ; l’ULCC a demandé son extradition des États-Unis. En juillet 2024, il avait publié une lettre accusant les trois conseillers d’avoir exigé ce pot-de-vin (environ 770 000 $) et disait craindre pour sa sécurité.",
+     "kr": "Rapò ULCC: yo akize twa konseye yo te egzije plis pase 750 000 $ nan men prezidan Bank nasyonal kredi a (BNC, bank leta) pou kenbe l nan pòs li, e yo te resevwa avantaj sou fòm liy kredi (kat ki apwouve davans jiska 20 000 $, dapre laprès). ULCC rekòmande pouswit pou abi fonksyon, kowonpi ak kowonpi pasif. Prezidan bank la, Raoul Pascal Pierre-Louis, vize tou; ULCC mande ekstradisyon li soti Etazini. Nan mwa jiyè 2024, li te pibliye yon lèt kote li akize twa konseye yo te egzije pòdeven sa a (apeprè 770 000 $) e li te di li te pè pou sekirite li.",
+     "s": [
+      "ap_bnc",
+      "star_bnc",
+      "mh_bnc"
+     ]
+    },
+    {
+     "d": {
+      "k": "2024-10-02",
+      "fr": "2 octobre 2024",
+      "kr": "2 oktòb 2024"
+     },
+     "cat": "resp",
+     "st": [
+      2
+     ],
+     "fr": "Les trois conseillers ont rejeté les accusations (AP, Reuters).",
+     "kr": "Twa konseye yo rejte akizasyon yo (AP, Reuters).",
+     "s": [
+      "ap_bnc",
+      "star_bnc"
+     ]
+    },
+    {
+     "d": {
+      "k": "2024-12-00",
+      "fr": "décembre 2024",
+      "kr": "desanm 2024"
+     },
+     "cat": "justice",
+     "st": [
+      0
+     ],
+     "fr": "Le juge d’instruction Benjamin Felisme cite à comparaître Emmanuel Vertilaire, Smith Augustin et Louis Gérald Gilles (Reuters).",
+     "kr": "Jij ensriksyon Benjamin Felisme sitasyon Emmanuel Vertilaire, Smith Augustin ak Louis Gérald Gilles (Reuters).",
+     "s": [
+      "reu_feb25"
+     ]
+    },
+    {
+     "d": {
+      "k": "2025-02-19",
+      "fr": "19 février 2025",
+      "kr": "19 fevriye 2025"
+     },
+     "cat": "justice",
+     "st": [
+      0
+     ],
+     "fr": "La Cour d’appel de Port-au-Prince annule cette citation : elle serait inconstitutionnelle, les trois conseillers ne pouvant être cités par un tribunal ordinaire en raison de leur statut présidentiel (décision rapportée par Le Nouvelliste, selon Reuters).",
+     "kr": "Kou dapèl Pòtoprens anile sitasyon sa a: li t ap anti-konstitisyonèl, paske twa konseye yo pa t ka sitasyone pa yon tribinal òdinè akòz estati prezidansyèl yo (desizyon Le Nouvelliste rapòte, dapre Reuters).",
+     "s": [
+      "reu_feb25"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Un rapport de l’ULCC est une recommandation de poursuites. Aucune décision définitive sur le fond n’apparaît dans les sources consultées. Le Conseil présidentiel de transition a depuis été dissous (selon l’AP).",
+    "kr": "Yon rapò ULCC se yon rekòmandasyon pou pouswit. Pa gen okenn desizyon definitif sou fon an nan sous nou te konsilte yo. Konsèy prezidansyèl tranzisyon an gen tan dibaze depi lè sa a (dapre AP)."
+   },
+   "cats": [
+    "ulcc"
+   ],
+   "st": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "hedouville",
+   "name": {
+    "fr": "Renan Hédouville",
+    "kr": "Renan Hédouville"
+   },
+   "role": {
+    "fr": "Ancien Protecteur du citoyen (Office de la protection du citoyen)",
+    "kr": "Ansyen Pwotektè sitwayen (Biwo pwoteksyon sitwayen)"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2025-05-08",
+      "fr": "8 mai 2025",
+      "kr": "8 me 2025"
+     },
+     "cat": "ulcc",
+     "st": [
+      1
+     ],
+     "fr": "Rapport de l’ULCC transmis à la justice : l’unité recommande que le parquet de Port-au-Prince engage des poursuites pour détournement de biens publics, abus de fonction, passation illégale de marchés et entrave à la justice, et qualifie sa gestion de « hautement corruptrice ». Des proches et collaborateurs sont aussi cités dans le rapport.",
+     "kr": "Rapò ULCC ki voye bay lajistis: inite a rekòmande pou paklè Pòtoprens angaje pouswit pou detounman byen piblik, abi fonksyon, bay mache ilegalman ak antrave lajistis, e li di jesyon li a « gen anpil kowonpsyon ladan l ». Kèk fanmi ak kolaboratè site tou nan rapò a.",
+     "s": [
+      "ul_may_gz",
+      "ul_may_nat",
+      "ul_may_hn"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Un rapport de l’ULCC est une recommandation de poursuites, pas un jugement. Dans les sources consultées, aucune condamnation liée à ce rapport n’est signalée, et aucune réponse publique de la personne n’a été trouvée (cela ne veut pas dire qu’il n’y en a pas).",
+    "kr": "Yon rapò ULCC se yon rekòmandasyon pou pouswit, se pa yon jijman. Nan sous nou te konsilte yo, pa gen okenn kondanasyon ki lye ak rapò sa a, e nou pa jwenn okenn repons piblik moun nan (sa pa vle di pa gen)."
+   },
+   "cats": [
+    "ulcc"
+   ],
+   "st": [
+    1
+   ]
+  },
+  {
+   "id": "francois",
+   "name": {
+    "fr": "Carl François",
+    "kr": "Carl François"
+   },
+   "role": {
+    "fr": "Ancien directeur général de l’OFATMA (assurance accidents du travail, maladie et maternité)",
+    "kr": "Ansyen direktè jeneral OFATMA (asirans aksidan travay, maladi ak matènite)"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2025-05-08",
+      "fr": "8 mai 2025",
+      "kr": "8 me 2025"
+     },
+     "cat": "ulcc",
+     "st": [
+      1
+     ],
+     "fr": "Rapport de l’ULCC : abus de fonction, passation illégale de marché public et prise illégale d’intérêt, à propos de contrats de service traiteur conclus hors des règles avec l’OFATMA.",
+     "kr": "Rapò ULCC: abi fonksyon, bay mache piblik ilegalman ak pran enterè ilegalman, a pwopo kontra sèvis tratè yo te siyen ak OFATMA andeyò règ yo.",
+     "s": [
+      "ul_may_nat",
+      "ul_may_gz"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Un rapport de l’ULCC est une recommandation de poursuites, pas un jugement. Dans les sources consultées, aucune condamnation liée à ce rapport n’est signalée, et aucune réponse publique de la personne n’a été trouvée (cela ne veut pas dire qu’il n’y en a pas).",
+    "kr": "Yon rapò ULCC se yon rekòmandasyon pou pouswit, se pa yon jijman. Nan sous nou te konsilte yo, pa gen okenn kondanasyon ki lye ak rapò sa a, e nou pa jwenn okenn repons piblik moun nan (sa pa vle di pa gen)."
+   },
+   "cats": [
+    "ulcc"
+   ],
+   "st": [
+    1
+   ]
+  },
+  {
+   "id": "vincent",
+   "name": {
+    "fr": "Stéphane Vincent",
+    "kr": "Stéphane Vincent"
+   },
+   "role": {
+    "fr": "Ancien directeur général de l’Immigration et de l’Émigration",
+    "kr": "Ansyen direktè jeneral Imigrasyon ak Emigrasyon"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2025-05-08",
+      "fr": "8 mai 2025",
+      "kr": "8 me 2025"
+     },
+     "cat": "ulcc",
+     "st": [
+      1
+     ],
+     "fr": "Rapport de l’ULCC transmis au parquet de Port-au-Prince sur la production de passeports entre le 23 septembre et le 25 novembre 2024 : l’ULCC l’accuse d’avoir autorisé la délivrance de centaines de passeports sans paiement des taxes ; le préjudice évoqué est d’environ 2 millions de dollars (Haitian Times).",
+     "kr": "Rapò ULCC ki voye bay paklè Pòtoprens sou pwodiksyon paspò ant 23 septanm ak 25 novanm 2024: ULCC akize l te otorize delivrans plizyè santèn paspò san peman taks; prejidis la se apeprè 2 milyon dola (Haitian Times).",
+     "s": [
+      "ul_may_hn",
+      "ul_may_gz"
+     ]
+    },
+    {
+     "d": {
+      "k": "2026-07-12",
+      "fr": "12 juillet 2026",
+      "kr": "12 jiyè 2026"
+     },
+     "cat": "justice",
+     "st": [
+      1
+     ],
+     "fr": "Au 12 juillet 2026, aucune issue judiciaire n’est signalée par Rezo Nòdwès ; ces qualifications restent celles d’un rapport administratif transmis à la justice.",
+     "kr": "Nan 12 jiyè 2026, Rezo Nòdwès pa siyale okenn rezilta jidisyè; kalifikasyon sa yo rete sa yon rapò administratif ki voye bay lajistis di.",
+     "s": [
+      "rezo_hc"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Un rapport de l’ULCC est une recommandation de poursuites, pas un jugement. Dans les sources consultées, aucune condamnation liée à ce rapport n’est signalée, et aucune réponse publique de la personne n’a été trouvée (cela ne veut pas dire qu’il n’y en a pas).",
+    "kr": "Yon rapò ULCC se yon rekòmandasyon pou pouswit, se pa yon jijman. Nan sous nou te konsilte yo, pa gen okenn kondanasyon ki lye ak rapò sa a, e nou pa jwenn okenn repons piblik moun nan (sa pa vle di pa gen)."
+   },
+   "cats": [
+    "ulcc"
+   ],
+   "st": [
+    1
+   ]
+  },
+  {
+   "id": "augustin_tnh",
+   "name": {
+    "fr": "Gamall Jules Augustin",
+    "kr": "Gamall Jules Augustin"
+   },
+   "role": {
+    "fr": "Ancien directeur général de la Télévision nationale d’Haïti (TNH)",
+    "kr": "Ansyen direktè jeneral Televizyon nasyonal Ayiti (TNH)"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2025-09-26",
+      "fr": "26 septembre 2025",
+      "kr": "26 septanm 2025"
+     },
+     "cat": "ulcc",
+     "st": [
+      1
+     ],
+     "fr": "Rapport de l’ULCC : il aurait falsifié la liste des employés dans le cadre du programme de cartes de débit de la BNC, avec un détournement de plus de 5 millions de gourdes. Son dossier a été transmis au cabinet d’instruction.",
+     "kr": "Rapò ULCC: li ta falsifye lis anplwaye yo nan pwogram kat debi BNC a, ak detounman plis pase 5 milyon goud. Dosye li voye bay kabinè ensriksyon.",
+     "s": [
+      "ul_sep2",
+      "ul_sep"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Un rapport de l’ULCC est une recommandation de poursuites, pas un jugement. Dans les sources consultées, aucune condamnation liée à ce rapport n’est signalée, et aucune réponse publique de la personne n’a été trouvée (cela ne veut pas dire qu’il n’y en a pas).",
+    "kr": "Yon rapò ULCC se yon rekòmandasyon pou pouswit, se pa yon jijman. Nan sous nou te konsilte yo, pa gen okenn kondanasyon ki lye ak rapò sa a, e nou pa jwenn okenn repons piblik moun nan (sa pa vle di pa gen)."
+   },
+   "cats": [
+    "ulcc"
+   ],
+   "st": [
+    1
+   ]
+  },
+  {
+   "id": "jeanronald",
+   "name": {
+    "fr": "Jean Ronald Joseph",
+    "kr": "Jean Ronald Joseph"
+   },
+   "role": {
+    "fr": "Ancien directeur général du Fonds national de l’éducation (FNE)",
+    "kr": "Ansyen direktè jeneral Fon nasyonal edikasyon (FNE)"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2025-12-08",
+      "fr": "8 décembre 2025",
+      "kr": "8 desanm 2025"
+     },
+     "cat": "ulcc",
+     "st": [
+      1
+     ],
+     "fr": "Rapport de l’ULCC : 162,8 millions de gourdes versés à 30 associations sans vérifier leur existence légale ni la pertinence de leurs projets ; 68 millions à 13 associations pour des projets hors mission éducative ; 22,6 millions utilisés à d’autres fins. Elle recommande un audit de la CSCCA, la restitution des sommes et des poursuites pour détournement de fonds publics, faux et usage de faux et entrave à la justice.",
+     "kr": "Rapò ULCC: 162,8 milyon goud te vèse bay 30 asosyasyon san verifye si yo egziste legalman ni si pwojè yo itil; 68 milyon bay 13 asosyasyon pou pwojè ki pa nan misyon edikasyon; 22,6 milyon itilize pou lòt bagay. Li rekòmande yon odit CSCCA, remèt lajan an ak pouswit pou detounman lajan piblik, fo ak itilizasyon fo ak antrave lajistis.",
+     "s": [
+      "ul_dec_jd"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Un rapport de l’ULCC est une recommandation de poursuites, pas un jugement. Dans les sources consultées, aucune condamnation liée à ce rapport n’est signalée, et aucune réponse publique de la personne n’a été trouvée (cela ne veut pas dire qu’il n’y en a pas).",
+    "kr": "Yon rapò ULCC se yon rekòmandasyon pou pouswit, se pa yon jijman. Nan sous nou te konsilte yo, pa gen okenn kondanasyon ki lye ak rapò sa a, e nou pa jwenn okenn repons piblik moun nan (sa pa vle di pa gen)."
+   },
+   "cats": [
+    "ulcc"
+   ],
+   "st": [
+    1
+   ]
+  },
+  {
+   "id": "durandis",
+   "name": {
+    "fr": "Patrick Durandis",
+    "kr": "Patrick Durandis"
+   },
+   "role": {
+    "fr": "Directeur général de l’Institut de sauvegarde du patrimoine national (ISPAN), selon l’ULCC",
+    "kr": "Direktè jeneral Enstiti sovgad patrimwàn nasyonal (ISPAN), dapre ULCC"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2025-12-08",
+      "fr": "8 décembre 2025",
+      "kr": "8 desanm 2025"
+     },
+     "cat": "ulcc",
+     "st": [
+      1
+     ],
+     "fr": "Rapport de l’ULCC (déclenché par un signalement de la Fondation Je Klere) sur un projet de restauration de sites historiques : fractionnement illégal de marchés, absence d’ouverture et d’évaluation des offres, attribution répétée de contrats à des entreprises proches de la direction. Elle recommande un audit complet et des poursuites pour abus de fonction et passation illégale de marchés.",
+     "kr": "Rapò ULCC (ki te kòmanse apre yon siyalman Fondasyon Je Klere) sou yon pwojè restorasyon sit istorik: divizyon mache ilegalman, pa gen ouvèti ni evalyasyon òf, kontra bay plizyè fwa konpayi ki pwòch direksyon an. Li rekòmande yon odit konplè ak pouswit pou abi fonksyon ak bay mache ilegalman.",
+     "s": [
+      "ul_dec_jd"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Un rapport de l’ULCC est une recommandation de poursuites, pas un jugement. Dans les sources consultées, aucune condamnation liée à ce rapport n’est signalée, et aucune réponse publique de la personne n’a été trouvée (cela ne veut pas dire qu’il n’y en a pas).",
+    "kr": "Yon rapò ULCC se yon rekòmandasyon pou pouswit, se pa yon jijman. Nan sous nou te konsilte yo, pa gen okenn kondanasyon ki lye ak rapò sa a, e nou pa jwenn okenn repons piblik moun nan (sa pa vle di pa gen)."
+   },
+   "cats": [
+    "ulcc"
+   ],
+   "st": [
+    1
+   ]
+  },
+  {
+   "id": "ulcc",
+   "name": {
+    "fr": "ULCC : rapports transmis à la justice, suites et limites",
+    "kr": "ULCC: rapò yo voye bay lajistis, swit ak limit yo"
+   },
+   "role": {
+    "fr": "Unité de lutte contre la corruption : bilan 2025-2026",
+    "kr": "Inite lite kont kowonpsyon: bilan 2025-2026"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2025-02-20",
+      "fr": "20 février 2025",
+      "kr": "20 fevriye 2025"
+     },
+     "cat": "ulcc",
+     "st": [
+      1
+     ],
+     "fr": "Selon Reuters, l’ULCC n’avait obtenu qu’une seule condamnation sur près de 90 enquêtes transmises à la justice (chiffres fournis par l’unité en 2024).",
+     "kr": "Dapre Reuters, ULCC pa t jwenn ase yon sèl kondanasyon sou prèske 90 ankèt li te voye bay lajistis (chif inite a te bay an 2024).",
+     "s": [
+      "reu_feb25"
+     ]
+    },
+    {
+     "d": {
+      "k": "2025-05-08",
+      "fr": "8 mai 2025",
+      "kr": "8 me 2025"
+     },
+     "cat": "ulcc",
+     "st": [
+      0
+     ],
+     "fr": "Six rapports d’enquête transmis à la justice (anciens responsables de l’Office de la protection du citoyen, de l’OFATMA et de l’Immigration : voir les fiches).",
+     "kr": "Sis rapò ankèt voye bay lajistis (ansyen responsab Biwo pwoteksyon sitwayen, OFATMA ak Imigrasyon: gade fich yo).",
+     "s": [
+      "ul_may_hn",
+      "ul_may_gz"
+     ]
+    },
+    {
+     "d": {
+      "k": "2025-09-26",
+      "fr": "26 septembre 2025",
+      "kr": "26 septanm 2025"
+     },
+     "cat": "ulcc",
+     "st": [
+      0
+     ],
+     "fr": "Sept rapports présentés à la presse : quatre déjà transmis avec déferrement (dont un ancien maire de Ouanaminthe et l’ancien directeur de la TNH), trois autres remis pour Port-au-Prince et Saint-Marc.",
+     "kr": "Sèt rapò prezante bay laprès: kat te deja voye ak defere (ki gen yon ansyen majistra Wanament ak ansyen direktè TNH a), twa lòt remèt pou Pòtoprens ak Sen Mak.",
+     "s": [
+      "ul_sep",
+      "ul_sep2"
+     ]
+    },
+    {
+     "d": {
+      "k": "2025-12-08",
+      "fr": "8 décembre 2025",
+      "kr": "8 desanm 2025"
+     },
+     "cat": "ulcc",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Cinq rapports transmis : ancien président Martelly, FNE, ISPAN, UPBAS et gestion de 50 millions de gourdes pour la fête du drapeau 2025. Le directeur de l’ULCC dit avoir produit 68 rapports d’enquête sous son administration et attendre la création d’un pôle judiciaire spécialisé dans les crimes financiers.",
+     "kr": "Senk rapò voye: ansyen prezidan Martelly, FNE, ISPAN, UPBAS ak jesyon 50 milyon goud pou fèt drapo 2025. Direktè ULCC di li pwodui 68 rapò ankèt anba administrasyon li e li ap tann kreyasyon yon pòl jidisyè espesyalize nan krim finansye.",
+     "s": [
+      "ul_dec_ap",
+      "ul_dec_jd"
+     ]
+    },
+    {
+     "d": {
+      "k": "2025-12-17",
+      "fr": "17 décembre 2025",
+      "kr": "17 desanm 2025"
+     },
+     "cat": "justice",
+     "st": [
+      0,
+      1,
+      2
+     ],
+     "fr": "Le décret sur la Haute Cour de justice (adopté le 1er décembre 2025, publié le 17 décembre) est critiqué par Ensemble contre la corruption : ses articles 4 et 13 étendraient une protection juridictionnelle à d’anciens hauts responsables et pourraient bloquer des poursuites. Le décret ne supprime pas l’ULCC ni les rapports déjà transmis (Rezo Nòdwès, juillet 2026).",
+     "kr": "Dekrè sou Wo kou jistis la (adopte 1ye desanm 2025, pibliye 17 desanm) kritike pa Ansanm kont kowonpsyon: atik 4 ak 13 li yo ta bay ansyen wo responsab yon pwoteksyon jiridiksyonèl e yo ta ka bloke pouswit. Dekrè a pa siprime ULCC ni rapò ki deja voye yo (Rezo Nòdwès, jiyè 2026).",
+     "s": [
+      "rezo_hc"
+     ]
+    },
+    {
+     "d": {
+      "k": "2026-03-11",
+      "fr": "11 mars 2026",
+      "kr": "11 mas 2026"
+     },
+     "cat": "justice",
+     "st": [
+      0
+     ],
+     "fr": "Une juridiction haïtienne annule une procédure pour détournement présumé de fonds publics (ordonnance de juin 2023) : saisine prématurée du juge, preuves insuffisantes, et rapports attribués à l’ULCC non signés donc juridiquement invalides (Horizon 360). L’affaire n’est pas nommée dans la source.",
+     "kr": "Yon jiridiksyon ayisyen anile yon pwosedi pou detounman prezime lajan piblik (òdonans jen 2023): jij la te sezi twò bonè, prèv pa t ase, e rapò yo atribiye bay ULCC pa t siyen donk yo envalid jiridikman (Horizon 360). Sous la pa nonmen dosye a.",
+     "s": [
+      "hn360"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "L’ULCC recommande, seule la justice juge. Plusieurs de ces dossiers sont très récents : leur état actuel est à vérifier avant diffusion.",
+    "kr": "ULCC rekòmande, se jistis sèlman ki jije. Plizyè nan dosye sa yo trè resan: eta yo kounye a pou verifye anvan difizyon."
+   },
+   "cats": [
+    "ulcc"
+   ],
+   "st": [
+    0,
+    1,
+    2
    ]
   },
   {
@@ -2173,6 +2996,54 @@
       "hl_cscca3",
       "nouv_pc"
      ]
+    },
+    {
+     "d": {
+      "k": "2019-03-13",
+      "fr": "13 mars 2019",
+      "kr": "13 mas 2019"
+     },
+     "cat": "justice",
+     "st": [
+      0
+     ],
+     "fr": "Le parquet de Port-au-Prince saisit le cabinet d’instruction par réquisitoire (plainte de l’État pour corruption, détournement de fonds publics, concussion et blanchiment liés à la gestion de PetroCaribe), selon une lettre du RNDDH.",
+     "kr": "Paklè Pòtoprens sezi kabinè ensriksyon pa rekizitwa (plent Leta pou kowonpsyon, detounman lajan piblik, konkisyon ak blanchi lajan ki lye ak jesyon PetroCaribe), dapre yon lèt RNDDH.",
+     "s": [
+      "rndh_pc"
+     ]
+    },
+    {
+     "d": {
+      "k": "2024-08-26",
+      "fr": "26 août 2024",
+      "kr": "26 out 2024"
+     },
+     "cat": "justice",
+     "st": [
+      1
+     ],
+     "fr": "Le RNDDH demande au doyen du tribunal de première instance de désigner un nouveau juge d’instruction pour relancer l’enquête, plus de trois ans après le réquisitoire.",
+     "kr": "RNDDH mande dwayen tribinal premye enstans lan deziyen yon nouvo jij ensriksyon pou relanse ankèt la, plis pase twa an apre rekizitwa a.",
+     "s": [
+      "rndh_pc"
+     ]
+    },
+    {
+     "d": {
+      "k": "2026-00-00",
+      "fr": "2026",
+      "kr": "2026"
+     },
+     "cat": "justice",
+     "st": [
+      1
+     ],
+     "fr": "Selon une analyse de Radio TV Dromage (2026), PetroCaribe offre une juridiction financière et trois rapports, mais toujours pas de grand procès pénal achevé ; l’État aurait déclaré à l’ONU en 2025 que des poursuites avaient été engagées après les rapports du Sénat et de la CSCCA.",
+     "kr": "Dapre yon analiz Radio TV Dromage (2026), PetroCaribe gen yon jiridiksyon finansyè ak twa rapò, men poko gen gwo pwosè penal ki fini; Leta ta di ONU an 2025 ke yo te angaje pouswit apre rapò Sena ak CSCCA yo.",
+     "s": [
+      "drom_pc"
+     ]
     }
    ],
    "resp": null,
@@ -2181,7 +3052,8 @@
     "kr": "Yon odit jwenn iregilarite; li pa ranplase yon jijman. Nan sous nou te konsilte yo, pa gen okenn desizyon jidisyè definitif sou fon an, e yo di lajistis ap avanse avèk prekosyon. Eta pwosedi yo kounye a pou verifye."
    },
    "cats": [
-    "audit"
+    "audit",
+    "ulcc"
    ],
    "st": [
     0,
@@ -2195,6 +3067,7 @@
   "all",
   "parl",
   "mag",
+  "ulcc",
   "ca",
   "us",
   "court",
