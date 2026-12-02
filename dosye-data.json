@@ -10,11 +10,13 @@
     "Même règle pour tous, quel que soit le camp politique.",
     "Les réponses et démentis sont indiqués quand ils existent dans les sources consultées.",
     "Sources en anglais : résumées et traduites ; le lien renvoie à l’original.",
-    "Hors périmètre de cette première version : chefs de gangs et sanctions pour violations des droits humains.",
+    "Hors périmètre : chefs de gangs, sanctions pour violations des droits humains ou pour atteinte à la paix sans lien avec la corruption, et dossier de l’assassinat de Jovenel Moïse.",
     "Liste non exhaustive. Date de vérification : 30 novembre 2026."
    ],
    "f": [
     "Tous",
+    "Parlementaires",
+    "Magistrats",
     "Sanctions du Canada",
     "Sanctions des États-Unis",
     "Condamnations",
@@ -54,11 +56,13 @@
     "Menm règ pou tout moun, kèlkeswa kan politik la.",
     "Nou make repons ak demanti yo lè yo egziste nan sous nou te konsilte yo.",
     "Sous angle yo: nou rezime yo epi tradui yo; lyen an mennen nan orijinal la.",
-    "Pa nan premye vèsyon sa a: chèf gang ak sanksyon pou vyolasyon dwa moun.",
+    "Pa nan dosye sa a: chèf gang, sanksyon pou vyolasyon dwa moun oswa pou atenn lapè san lyen ak kowonpi, ak dosye asasina Jovenel Moïse.",
     "Lis la pa konplè. Dat verifikasyon: 30 novanm 2026."
    ],
    "f": [
     "Tout",
+    "Palmantè",
+    "Majistra",
     "Sanksyon Kanada",
     "Sanksyon Etazini",
     "Kondanasyon",
@@ -314,6 +318,41 @@
    "t": "Le Nouvelliste – dossier PetroCaribe : la justice avance prudemment",
    "u": "https://lenouvelliste.com/en/article/242858/petrocaribe-case-justice-treads-carefully",
    "l": "en"
+  },
+  "doj_philippe": {
+   "t": "Département de la Justice (É.-U.) – Guy Philippe plaide coupable (2017)",
+   "u": "https://www.justice.gov/archives/opa/pr/haitian-national-pleads-guilty-conspiring-launder-money-derived-drug-trafficking",
+   "l": "en"
+  },
+  "dea_philippe": {
+   "t": "DEA – Guy Philippe condamné à 108 mois (21 juin 2017)",
+   "u": "https://www.dea.gov/press-releases/2017/06/21/haitian-national-sentenced-108-months-federal-prison-conspiring-launder",
+   "l": "en"
+  },
+  "insight_philippe": {
+   "t": "InSight Crime – un sénateur élu haïtien plaide coupable (2017)",
+   "u": "https://insightcrime.org/news/brief/haiti-senator-elect-guilty-money-laundering-us/",
+   "l": "en"
+  },
+  "aol_bell": {
+   "t": "Miami Herald (via AOL) – les États-Unis sanctionnent d’autres Haïtiens (déc. 2022)",
+   "u": "https://www.aol.com/u-sanctions-more-haitians-including-225338761.html",
+   "l": "en"
+  },
+  "aol_bodeau": {
+   "t": "Miami Herald (via AOL) – les États-Unis accusent Gary Bodeau de « corruption importante » (avril 2023)",
+   "u": "https://www.aol.com/u-sanctions-former-president-haiti-151521559.html",
+   "l": "en"
+  },
+  "hl_cspj": {
+   "t": "HaitiLibre – 28 magistrats non certifiés par le CSPJ (18 janv. 2023)",
+   "u": "https://www.haitilibre.com/en/news-38636-haiti-flash-vast-sweep-in-the-judicial-system-28-magistrates-sidelined-list.html",
+   "l": "en"
+  },
+  "herald_cspj": {
+   "t": "Miami Herald (via inkl) – ces juges haïtiens pointés du doigt",
+   "u": "https://inkl.com/news/they-stole-and-they-freed-criminals-now-these-haiti-judges-are-being-singled-out",
+   "l": "en"
   }
  },
  "cases": [
@@ -373,6 +412,7 @@
    },
    "cats": [
     "ca",
+    "parl",
     "us"
    ],
    "st": [
@@ -452,6 +492,7 @@
    },
    "cats": [
     "ca",
+    "parl",
     "us"
    ],
    "st": [
@@ -516,6 +557,7 @@
    },
    "cats": [
     "ca",
+    "parl",
     "us"
    ],
    "st": [
@@ -739,6 +781,7 @@
    },
    "cats": [
     "ca",
+    "parl",
     "us"
    ],
    "st": [
@@ -785,11 +828,12 @@
      "cat": "us",
      "st": [
       0,
-      4
+      1
      ],
-     "fr": "Sanctionné par le Trésor américain (OFAC) le 5 avril 2023, d’après la dépêche CMC. Le décret exact et le motif détaillé sont à vérifier sur le communiqué du Trésor.",
-     "kr": "Trezò ameriken an (OFAC) sanksyone l 5 avril 2023, dapre depèch CMC a. Dekrè egzak la ak rezon detaye a pou verifye sou kominike Trezò a.",
+     "fr": "Sanctionné par le Trésor américain le 5 avril 2023 : accusé d’avoir facilité et sollicité des pots-de-vin de plusieurs millions de dollars (« corruption importante »), selon le Miami Herald.",
+     "kr": "Trezò ameriken an sanksyone l 5 avril 2023: yo akize l te fasilite e mande pòdeven plizyè milyon dola (« kowonpi enpòtan »), dapre Miami Herald.",
      "s": [
+      "aol_bodeau",
       "cmc_bodeau"
      ]
     }
@@ -801,12 +845,12 @@
    },
    "cats": [
     "ca",
+    "parl",
     "us"
    ],
    "st": [
     0,
-    1,
-    4
+    1
    ]
   },
   {
@@ -1127,7 +1171,8 @@
     "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
    },
    "cats": [
-    "ca"
+    "ca",
+    "parl"
    ],
    "st": [
     0,
@@ -1395,7 +1440,8 @@
     "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
    },
    "cats": [
-    "ca"
+    "ca",
+    "parl"
    ],
    "st": [
     0,
@@ -1439,7 +1485,8 @@
     "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
    },
    "cats": [
-    "ca"
+    "ca",
+    "parl"
    ],
    "st": [
     0,
@@ -1737,6 +1784,300 @@
    ]
   },
   {
+   "id": "philippe",
+   "name": {
+    "fr": "Guy Philippe",
+    "kr": "Guy Philippe"
+   },
+   "role": {
+    "fr": "Ancien officier de haut rang de la Police nationale ; sénateur élu en 2016 (arrêté avant son entrée en fonction)",
+    "kr": "Ansyen ofisye wo nivo Lapolis nasyonal; senatè eli an 2016 (yo arete l anvan l pran fonksyon)"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2017-04-24",
+      "fr": "24 avril 2017",
+      "kr": "24 avril 2017"
+     },
+     "cat": "court",
+     "st": [
+      0
+     ],
+     "fr": "Plaide coupable d’un chef de complot de blanchiment d’argent lié au trafic de drogue (paiements issus de ventes de drogue aux États-Unis, fin des années 1990 – début des années 2000).",
+     "kr": "Li plede koupab pou yon chèf konplo blanchi lajan ki lye ak trafik dwòg (lajan ki soti nan lavant dwòg Etazini, fen ane 1990 yo – kòmansman ane 2000 yo).",
+     "s": [
+      "doj_philippe",
+      "insight_philippe"
+     ]
+    },
+    {
+     "d": {
+      "k": "2017-06-21",
+      "fr": "21 juin 2017",
+      "kr": "21 jen 2017"
+     },
+     "cat": "court",
+     "st": [
+      0
+     ],
+     "fr": "Condamné à 108 mois de prison (9 ans) par un tribunal fédéral de Miami, avec une décision de confiscation de 1,5 million de dollars.",
+     "kr": "Yon tribinal federal Miami kondane l a 108 mwa prizon (9 an), ak yon desizyon konfiskasyon 1,5 milyon dola.",
+     "s": [
+      "dea_philippe"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Condamnation prononcée aux États-Unis après un accord de plaidoyer (l’accusation de trafic de drogue a été abandonnée). Cette fiche ne porte que sur cette condamnation ; les événements postérieurs ne sont pas traités ici.",
+    "kr": "Se kondanasyon ki pwononse Etazini apre yon akò plede koupab (akizasyon trafik dwòg la te abandone). Fich sa a pale sèlman de kondanasyon sa a; sa ki te pase apre a pa trete isit la."
+   },
+   "cats": [
+    "court",
+    "parl"
+   ],
+   "st": [
+    0
+   ]
+  },
+  {
+   "id": "bell",
+   "name": {
+    "fr": "Romel Bell",
+    "kr": "Romel Bell"
+   },
+   "role": {
+    "fr": "Ancien directeur de l’Administration générale des douanes",
+    "kr": "Ansyen direktè Administrasyon jeneral dwàn"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2022-01-01",
+      "fr": "1er janvier 2022",
+      "kr": "1 janvye 2022"
+     },
+     "cat": "audit",
+     "st": [
+      1,
+      4
+     ],
+     "fr": "Selon la presse, l’Unité de lutte contre la corruption (ULCC) a ouvert en 2022 une enquête sur des accusations de corruption et de trafic d’armes visant Romel Bell. Mois exact à vérifier.",
+     "kr": "Dapre laprès, Inite lite kont kowonpi (ULCC) louvri an 2022 yon ankèt sou akizasyon kowonpi ak trafik zam ki vize Romel Bell. Mwa egzak la pou verifye.",
+     "s": [
+      "aol_bell"
+     ]
+    },
+    {
+     "d": {
+      "k": "2022-12-09",
+      "fr": "9 décembre 2022",
+      "kr": "9 desanm 2022"
+     },
+     "cat": "us",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Désigné par le département d’État américain pour avoir abusé de sa fonction publique en participant à des activités de corruption : sanctions financières et restrictions de visa.",
+     "kr": "Depatman Deta ameriken an deziyen l paske li te abize fonksyon piblik li nan patisipe nan aktivite kowonpi: sanksyon finansye ak restriksyon vizas.",
+     "s": [
+      "aol_bell"
+     ]
+    },
+    {
+     "d": {
+      "k": "2023-04-03",
+      "fr": "3 avril 2023",
+      "kr": "3 avril 2023"
+     },
+     "cat": "audit",
+     "st": [
+      1
+     ],
+     "fr": "Début avril 2023, un juge d’instruction (Jean Wilner Morin) demande des interdictions de voyage visant huit personnes, dont Romel Bell, dans une enquête sur un trafic illicite et du blanchiment aux ports, qui s’appuie sur un rapport de 48 pages de l’ULCC.",
+     "kr": "Nan kòmansman avril 2023, yon jij ensriksyon (Jean Wilner Morin) mande entèdiksyon vwayaj pou uit moun, ki gen Romel Bell, nan yon ankèt sou trafik ilegal ak blanchi lajan nan pò yo, ki baze sou yon rapò 48 paj ULCC.",
+     "s": [
+      "aol_bodeau"
+     ]
+    },
+    {
+     "d": {
+      "k": "2022-12-10",
+      "fr": "10 décembre 2022",
+      "kr": "10 desanm 2022"
+     },
+     "cat": "resp",
+     "st": [
+      2
+     ],
+     "fr": "Le Miami Herald indique ne pas avoir pu le joindre pour obtenir sa réaction.",
+     "kr": "Miami Herald di li pa t ka rive jwenn li pou tande repons li.",
+     "s": [
+      "aol_bell",
+      "aol_bodeau"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Mesure administrative (désignation américaine) et enquêtes ; aucune condamnation n’apparaît dans les sources consultées.",
+    "kr": "Se yon mezi administratif (dezyiyasyon ameriken) ak ankèt; pa gen kondanasyon nan sous nou te konsilte yo."
+   },
+   "cats": [
+    "audit",
+    "us"
+   ],
+   "st": [
+    0,
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "id": "cspj",
+   "name": {
+    "fr": "Magistrats non certifiés par le CSPJ (janvier 2023)",
+    "kr": "Majistra CSPJ pa sètifye ankò (janvye 2023)"
+   },
+   "role": {
+    "fr": "Conseil supérieur du pouvoir judiciaire : vérification de 59 magistrats",
+    "kr": "Konsèy siperyè pouvwa jidisyè a: verifikasyon 59 majistra"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2023-01-18",
+      "fr": "18 janvier 2023",
+      "kr": "18 janvye 2023"
+     },
+     "cat": "cspj",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Le CSPJ remet au ministre de la Justice par intérim une liste de 59 magistrats examinés : 28 (47,4 %) sont sanctionnés et ne sont plus certifiés, selon les cas pour manque d’intégrité morale, abus d’autorité, ivresse, libération de criminels notoires ou qualifications insuffisantes. La liste complète des 28 noms figure dans la source.",
+     "kr": "CSPJ la remèt minis Jistis ki entèrimè a yon lis 59 majistra yo egzamine: 28 (47,4 %) sanksyone e yo pa sètifye ankò, dapre ka a pou mank entegrite moral, abi otorite, sou, lage kriminèl ki konnen yo oswa kalifikasyon ki pa ase. Lis konplè 28 non yo nan sous la.",
+     "s": [
+      "hl_cspj",
+      "herald_cspj"
+     ]
+    },
+    {
+     "d": {
+      "k": "2023-01-18",
+      "fr": "18 janvier 2023",
+      "kr": "18 janvye 2023"
+     },
+     "cat": "cspj",
+     "st": [
+      1
+     ],
+     "fr": "Jean Osner Petit-Papa : aurait exonéré l’ancien questeur du Sénat, accusé de détournement.",
+     "kr": "Jean Osner Petit-Papa: li ta egzonere ansyen kesyonè Sena a, yo te akize l pou detounman.",
+     "s": [
+      "hl_cspj"
+     ]
+    },
+    {
+     "d": {
+      "k": "2023-01-18",
+      "fr": "18 janvier 2023",
+      "kr": "18 janvye 2023"
+     },
+     "cat": "cspj",
+     "st": [
+      1
+     ],
+     "fr": "Ramoncite Accimé : chargée du dossier PetroCaribe, elle aurait suspendu l’enquête ; elle était vice-présidente de l’Association nationale des magistrats haïtiens (ANAMAH).",
+     "kr": "Ramoncite Accimé: li te chaje dosye PetroCaribe a, li ta sispann ankèt la; li te vis-prezidan Asosyasyon nasyonal majistra ayisyen (ANAMAH).",
+     "s": [
+      "hl_cspj"
+     ]
+    },
+    {
+     "d": {
+      "k": "2023-01-18",
+      "fr": "18 janvier 2023",
+      "kr": "18 janvye 2023"
+     },
+     "cat": "cspj",
+     "st": [
+      1
+     ],
+     "fr": "Garry Orélien : accusé de corruption ; il était juge d’instruction dans le dossier de l’assassinat de Jovenel Moïse.",
+     "kr": "Garry Orélien: yo akize l pou kowonpi; li te jij ensriksyon nan dosye asasina Jovenel Moïse la.",
+     "s": [
+      "hl_cspj"
+     ]
+    },
+    {
+     "d": {
+      "k": "2023-01-18",
+      "fr": "18 janvier 2023",
+      "kr": "18 janvye 2023"
+     },
+     "cat": "cspj",
+     "st": [
+      1
+     ],
+     "fr": "Ikenson Edumé : avait annulé des mandats visant des actionnaires de Sogener dans le dossier opposant l’État à cette société d’électricité privée ; secrétaire général du Réseau national des magistrats haïtiens (RENAMAH).",
+     "kr": "Ikenson Edumé: li te anile manda ki vize aksyonè Sogener nan dosye Leta ak konpayi elektrisite prive sa a; sekretè jeneral Rezo nasyonal majistra ayisyen (RENAMAH).",
+     "s": [
+      "hl_cspj"
+     ]
+    },
+    {
+     "d": {
+      "k": "2023-01-18",
+      "fr": "18 janvier 2023",
+      "kr": "18 janvye 2023"
+     },
+     "cat": "cspj",
+     "st": [
+      1,
+      2
+     ],
+     "fr": "Jacques Lafontant : commissaire du gouvernement de Port-au-Prince, « très décrié » et sans l’intégrité morale requise, selon le CSPJ. Il qualifie la décision d’illégale et accuse certains membres du CSPJ de conspiration.",
+     "kr": "Jacques Lafontant: komisè gouvènman Pòtoprens, « anpil moun kritike l » e li pa gen entegrite moral ki nesesè, dapre CSPJ. Li di desizyon an ilegal e li akize kèk manm CSPJ konplote.",
+     "s": [
+      "hl_cspj"
+     ]
+    },
+    {
+     "d": {
+      "k": "2023-01-18",
+      "fr": "18 janvier 2023",
+      "kr": "18 janvye 2023"
+     },
+     "cat": "cspj",
+     "st": [
+      1
+     ],
+     "fr": "Roosevelt Zamor : commissaire du gouvernement de Croix-des-Bouquets ; il aurait facilité la libération de plusieurs criminels présumés notoires.",
+     "kr": "Roosevelt Zamor: komisè gouvènman Kwadèboukè; li ta fasilite lage plizyè kriminèl prezime ki konnen.",
+     "s": [
+      "hl_cspj"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Une non-certification est une décision disciplinaire du CSPJ, pas une condamnation pénale. Les motifs sont ceux rapportés par la presse ; plusieurs magistrats cités les contestent ou n’ont pas été entendus ici. Plusieurs d’entre eux dirigeaient des dossiers sensibles, ce qui impose de lire ces décisions avec prudence.",
+    "kr": "Yon non-sètifikasyon se yon desizyon disiplinè CSPJ, se pa yon kondanasyon penal. Rezon yo se sa laprès la rapòte; plizyè majistra yo site diskite yo oswa yo pa t tande yo isit la. Plizyè nan yo t ap dirije dosye delika, kidonk fò nou li desizyon sa yo avèk prekosyon."
+   },
+   "cats": [
+    "mag"
+   ],
+   "st": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
    "id": "petrocaribe",
    "name": {
     "fr": "PetroCaribe : les audits de la CSCCA",
@@ -1852,6 +2193,8 @@
  ],
  "cats": [
   "all",
+  "parl",
+  "mag",
   "ca",
   "us",
   "court",

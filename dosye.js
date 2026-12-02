@@ -1,7 +1,7 @@
 let X,L='fr',cat='all',op=null;
 try{L=localStorage.getItem('l')||'fr'}catch(e){}
 const $=id=>document.getElementById(id);
-const TG={fr:{ca:'Canada',us:'États-Unis',court:'Tribunal (É.-U.)',audit:'Audit',resp:'Réponse'},kr:{ca:'Kanada',us:'Etazini',court:'Tribinal (Etazini)',audit:'Odit',resp:'Repons'}};
+const TG={fr:{ca:'Canada',us:'États-Unis',court:'Tribunal (É.-U.)',audit:'Audit',cspj:'CSPJ',resp:'Réponse'},kr:{ca:'Kanada',us:'Etazini',court:'Tribinal (Etazini)',audit:'Odit',cspj:'CSPJ',resp:'Repons'}};
 const chips=(a,u)=>a.map(k=>`<span class="chip k${k}">${u.st[k]}</span>`).join('');
 function card(c,u){
  const ids=[];c.items.forEach(it=>it.s.forEach(s=>{if(!ids.includes(s))ids.push(s)}));
