@@ -1,7 +1,7 @@
 let X,L='fr',cat='all',op=null;
 try{L=localStorage.getItem('l')||'fr'}catch(e){}
 const $=id=>document.getElementById(id);
-const TG={fr:{ca:'Canada',us:'États-Unis',court:'Tribunal (É.-U.)',audit:'Audit',cspj:'CSPJ',ulcc:'ULCC',justice:'Justice haïtienne',resp:'Réponse'},kr:{ca:'Kanada',us:'Etazini',court:'Tribinal (Etazini)',audit:'Odit',cspj:'CSPJ',ulcc:'ULCC',justice:'Jistis ayisyen',resp:'Repons'}};
+const TG={fr:{ca:'Canada',us:'États-Unis',court:'Tribunal (É.-U.)',audit:'Audit',cspj:'CSPJ',ulcc:'ULCC',justice:'Justice haïtienne',press:'Enquête de presse',un:'ONU',resp:'Réponse'},kr:{ca:'Kanada',us:'Etazini',court:'Tribinal (Etazini)',audit:'Odit',cspj:'CSPJ',ulcc:'ULCC',justice:'Jistis ayisyen',press:'Ankèt laprès',un:'ONU',resp:'Repons'}};
 const chips=(a,u)=>a.map(k=>`<span class="chip k${k}">${u.st[k]}</span>`).join('');
 function card(c,u){
  const ids=[];c.items.forEach(it=>it.s.forEach(s=>{if(!ids.includes(s))ids.push(s)}));

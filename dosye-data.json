@@ -11,15 +11,16 @@
     "Les réponses et démentis sont indiqués quand ils existent dans les sources consultées.",
     "Sources en anglais : résumées et traduites ; le lien renvoie à l’original.",
     "Hors périmètre : chefs de gangs, sanctions pour violations des droits humains ou pour atteinte à la paix sans lien avec la corruption, et dossier de l’assassinat de Jovenel Moïse.",
-    "Un rapport de l’ULCC est une recommandation de poursuites : il ne vaut pas jugement.",
+    "Un rapport de l’ULCC est une recommandation de poursuites : il ne vaut pas jugement. Posséder une société offshore, révélée par une fuite, n’est pas illégal en soi.",
     "Ce dossier ne recommande ni ne déconseille aucun candidat ni parti.",
-    "Liste non exhaustive. Date de vérification : 2 décembre 2026."
+    "Liste non exhaustive. Date de vérification : 2 décembre 2026 (certains faits sont très récents)."
    ],
    "f": [
     "Tous",
     "Parlementaires",
     "Magistrats",
     "ULCC et justice haïtienne",
+    "Presse, fuites et ONU",
     "Sanctions du Canada",
     "Sanctions des États-Unis",
     "Condamnations",
@@ -42,7 +43,7 @@
    ],
    "std": [
     "fait juridique ou judiciaire vérifié (inscription sur une liste, condamnation)",
-    "accusation ou constat d’une autorité (gouvernement, audit), non tranché par un tribunal",
+    "accusation ou constat d’une autorité ou d’une enquête de presse (gouvernement, audit, ONU, ICIJ), non tranché par un tribunal",
     "démenti public ou recours de la personne ou de la société",
     "peu de sources",
     "à vérifier avant toute diffusion"
@@ -60,7 +61,7 @@
     "Nou make repons ak demanti yo lè yo egziste nan sous nou te konsilte yo.",
     "Sous angle yo: nou rezime yo epi tradui yo; lyen an mennen nan orijinal la.",
     "Pa nan dosye sa a: chèf gang, sanksyon pou vyolasyon dwa moun oswa pou atenn lapè san lyen ak kowonpi, ak dosye asasina Jovenel Moïse.",
-    "Yon rapò ULCC se yon rekòmandasyon pou pouswit: li pa vo yon jijman.",
+    "Yon rapò ULCC se yon rekòmandasyon pou pouswit: li pa vo yon jijman. Posede yon konpayi òfchò ki parèt nan yon fuit pa ilegal nan tèt li.",
     "Dosye sa a pa rekòmande ni pa deskonseye okenn kandida ni pati.",
     "Lis la pa konplè. Dat verifikasyon: 2 desanm 2026."
    ],
@@ -69,6 +70,7 @@
     "Palmantè",
     "Majistra",
     "ULCC ak jistis ayisyen",
+    "Laprès, fuit ak ONU",
     "Sanksyon Kanada",
     "Sanksyon Etazini",
     "Kondanasyon",
@@ -91,7 +93,7 @@
    ],
    "std": [
     "fè jiridik oswa jidisyè verifye (enskripsyon sou yon lis, kondanasyon)",
-    "akizasyon oswa konstat yon otorite (gouvènman, odit), yon tribinal poko deside",
+    "akizasyon oswa konstat yon otorite oswa yon ankèt laprès (gouvènman, odit, ONU, ICIJ), yon tribinal poko deside",
     "demanti piblik oswa rekou moun nan oswa konpayi an",
     "ti sous",
     "pou verifye anvan nenpòt difizyon"
@@ -454,6 +456,106 @@
    "t": "Radio TV Dromage – trois rendez-vous manqués avec la justice (2026)",
    "u": "https://radiotvdromage.com/haiti-les-trois-grands-rendez-vous-manques-avec-la-justice-petrocaribe-26-gangs-et-leurs-chefs-et-le-magnicide-du-7-juillet-2021/",
    "l": "fr"
+  },
+  "icij_bigio": {
+   "t": "ICIJ – comment avocats et banquiers américains ont aidé deux magnats haïtiens (7 févr. 2023)",
+   "u": "https://www.icij.org/investigations/pandora-papers/how-us-lawyers-and-bankers-aided-powerful-haitian-tycoons-now-sanctioned-over-corruption-by-canada/",
+   "l": "en"
+  },
+  "nouv_bigio": {
+   "t": "Le Nouvelliste – décès de l’homme d’affaires Gilbert Bigio (29 sept. 2026)",
+   "u": "https://www.lenouvelliste.com/article/272433/deces-de-lhomme-daffaires-gilbert-bigio",
+   "l": "fr"
+  },
+  "dt_bigio": {
+   "t": "Dominican Today – Gilbert Bigio meurt à 91 ans (30 sept. 2026)",
+   "u": "https://dominicantoday.com/gilbert-bigio-founder-of-gb-group-and-texaco-operator-dies-at-91/",
+   "l": "en"
+  },
+  "icij_trident": {
+   "t": "ICIJ – données Trident Trust ajoutées à la base Offshore Leaks (Pandora Papers)",
+   "u": "https://icij.org/?p=22203",
+   "l": "en"
+  },
+  "plenglish": {
+   "t": "Prensa Latina – l’ex-Premier ministre dément tout lien avec les Pandora Papers (5 oct. 2021)",
+   "u": "https://www.plenglish.com/?p=130154",
+   "l": "en"
+  },
+  "icihaiti_lam": {
+   "t": "iciHaiti – note de clarification du secrétariat de Laurent Lamothe (6 oct. 2021)",
+   "u": "https://www.icihaiti.com/en/news-34925-icihaiti-pandora-papers-clarification-note-concerning-former-pm-laurent-lamothe.html",
+   "l": "en"
+  },
+  "oldb_hti": {
+   "t": "ICIJ – base Offshore Leaks : entités liées à Haïti (Pandora Papers)",
+   "u": "https://offshoreleaks.icij.org/investigations/pandora-papers?c=HTI",
+   "l": "en"
+  },
+  "ofac_mart": {
+   "t": "Trésor américain – sanctions contre un ancien président haïtien (20 août 2024)",
+   "u": "https://home.treasury.gov/news/press-releases/jy2542",
+   "l": "en"
+  },
+  "aj_mart": {
+   "t": "Al Jazeera – les États-Unis sanctionnent Martelly (20 août 2024)",
+   "u": "https://www.aljazeera.com/news/2024/8/20/us-sanctions-former-haitian-president-over-alleged-drug-trafficking",
+   "l": "en"
+  },
+  "rio_mart": {
+   "t": "Rio Times – Martelly demande un échange à Marco Rubio (26 nov. 2026)",
+   "u": "https://www.riotimesonline.com/haiti-martelly-asks-rubio-direct-exchange-2026/",
+   "l": "en"
+  },
+  "juno_letter": {
+   "t": "Juno7 – deux élus américains réclament des sanctions et citent Martelly (nov. 2026)",
+   "u": "https://www.juno7.ht/haiti-sanctions-soutiens-gangs-martelly-shaheen-meeks/",
+   "l": "fr"
+  },
+  "juno_debloke": {
+   "t": "Juno7 – DEBLOKE demande des clarifications (24 nov. 2026)",
+   "u": "https://www.juno7.ht/michel-martelly-cite-par-deux-elus-americains-debloke-demande-des-clarifications/",
+   "l": "fr"
+  },
+  "rezo_cands": {
+   "t": "Rezo Nòdwès – le secteur privé invite les candidats sous sanctions à envisager leur retrait (28 nov. 2026)",
+   "u": "https://rezonodwes.com/2026/11/michel-martelly-put-on-notice-haitis-business-elite-has-spoken-but-where-has-it-been-all-these-years/",
+   "l": "en"
+  },
+  "blitz": {
+   "t": "BLiTZ (d’après OCCRP) – la loi de 2025 et la réponse du département d’État (28 nov. 2026)",
+   "u": "https://weeklyblitz.net/2026/11/28/haitis-gang-crisis-exposes-washingtons-failure-to-hold-powerful-elites-accountable/",
+   "l": "en"
+  },
+  "rio_dem": {
+   "t": "Rio Times – des démocrates américains réclament des sanctions (25 nov. 2026)",
+   "u": "https://www.riotimesonline.com/us-democrats-haiti-gang-sponsors-sanctions-law-2026/",
+   "l": "en"
+  },
+  "un_juno": {
+   "t": "Juno7 – l’ONU met en cause des responsables politiques et économiques (7 oct. 2026)",
+   "u": "https://www.juno7.ht/rapport-onu-reseaux-politiques-economiques-soutien-gangs-haiti/",
+   "l": "fr"
+  },
+  "un_ht": {
+   "t": "The Haitian Times – des politiciens cités par l’ONU demandent des preuves (15 oct. 2026)",
+   "u": "https://haitiantimes.com/2026/10/15/haitian-politicians-accused-un-report-demand-evidence/",
+   "l": "en"
+  },
+  "un_ap": {
+   "t": "AP (via Yahoo) – le panel de l’ONU : gangs, politiciens corrompus, policiers (oct. 2026)",
+   "u": "https://www.yahoo.com/news/world/articles/u-n-panel-gangs-corrupt-014750610.html",
+   "l": "en"
+  },
+  "un_ecoi": {
+   "t": "ONU – rapport intermédiaire du Groupe d’experts sur Haïti, S/2026/241",
+   "u": "https://www.ecoi.net/en/document/2139062.html",
+   "l": "en"
+  },
+  "un_wired": {
+   "t": "Wiredja – les experts de l’ONU et les parrains politiques et économiques des gangs (oct. 2026)",
+   "u": "https://wiredja.com/categories/newsberg/regions/caribbean/caribbean-haitis-vote-off-un-experts-trace-gangs-political-and-business-patrons",
+   "l": "en"
   }
  },
  "cases": [
@@ -584,6 +686,22 @@
      "s": [
       "hl_lat"
      ]
+    },
+    {
+     "d": {
+      "k": "2026-09-08",
+      "fr": "8 septembre 2026",
+      "kr": "8 septanm 2026"
+     },
+     "cat": "un",
+     "st": [
+      1
+     ],
+     "fr": "Le Groupe d’experts de l’ONU (rapport 2026) évoque le recours historique à des groupes armés par Youri Latortue et Prophane Victor dans l’Artibonite. Allégation du rapport, non jugée.",
+     "kr": "Gwoup ekspè ONU a (rapò 2026) pale de itilizasyon istorik gwoup ame pa Youri Latortue ak Prophane Victor nan Latibonit. Se yon alegasyon rapò a, san jijman.",
+     "s": [
+      "un_juno"
+     ]
     }
    ],
    "resp": null,
@@ -594,6 +712,7 @@
    "cats": [
     "ca",
     "parl",
+    "press",
     "us"
    ],
    "st": [
@@ -749,20 +868,74 @@
      "s": [
       "ul_dec_ap"
      ]
+    },
+    {
+     "d": {
+      "k": "2024-08-20",
+      "fr": "20 août 2024",
+      "kr": "20 out 2024"
+     },
+     "cat": "us",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Sanctionné par le Trésor américain (OFAC, décret 14059) pour trafic de drogue : selon le Trésor, il aurait abusé de son influence pour faciliter le trafic de drogues, dont la cocaïne, vers les États-Unis, blanchi des produits de la drogue, travaillé avec des trafiquants haïtiens et parrainé plusieurs gangs.",
+     "kr": "Trezò ameriken an (OFAC, dekrè 14059) sanksyone l pou trafik dwòg: dapre Trezò a, li ta abize enfliyans li pou fasilite trafik dwòg, tankou kokayin, pou Etazini, blanchi lajan dwòg, travay ak trafikan ayisyen e patwone plizyè gang.",
+     "s": [
+      "ofac_mart",
+      "aj_mart"
+     ]
+    },
+    {
+     "d": {
+      "k": "2026-10-22",
+      "fr": "22 octobre 2026",
+      "kr": "22 oktòb 2026"
+     },
+     "cat": "resp",
+     "st": [
+      2
+     ],
+     "fr": "Dans une lettre à Marco Rubio datée du 22 octobre 2026 (rendue publique le 25 novembre), il juge ces accusations infondées et demande un échange direct pour donner sa version. Sa plateforme DEBLOKE réclame des preuves précises et vérifiables. Aucune décision de justice n’a été trouvée dans les sources consultées.",
+     "kr": "Nan yon lèt pou Marco Rubio ki date 22 oktòb 2026 (pibliye 25 novanm), li jije akizasyon sa yo san fondman e li mande yon echanj dirèk pou bay vèsyon li. Platfòm li DEBLOKE mande prèv presi ak verifyab. Pa gen okenn desizyon jistis nan sous nou te konsilte yo.",
+     "s": [
+      "rio_mart",
+      "juno_debloke"
+     ]
+    },
+    {
+     "d": {
+      "k": "2026-11-23",
+      "fr": "23 novembre 2026",
+      "kr": "23 novanm 2026"
+     },
+     "cat": "us",
+     "st": [
+      1
+     ],
+     "fr": "Lettre de la sénatrice Jeanne Shaheen et du représentant Gregory Meeks à l’administration américaine : ils réclament l’application de la loi de 2025 sur la collusion criminelle en Haïti et citent Michel Martelly, candidat annoncé à la présidentielle, comme lié à plusieurs gangs. C’est une prise de position d’élus, pas une décision de justice ni une nouvelle sanction.",
+     "kr": "Lèt Senatè Jeanne Shaheen ak Reprezantan Gregory Meeks voye bay administrasyon ameriken an: yo mande aplikasyon lwa 2025 la sou konplisite kriminèl an Ayiti epi yo site Michel Martelly, kandida ki anonse pou prezidans lan, kòm lye ak plizyè gang. Se yon pozisyon eli, se pa yon desizyon jistis ni yon nouvo sanksyon.",
+     "s": [
+      "juno_letter",
+      "rio_dem"
+     ]
     }
    ],
    "resp": null,
    "unk": {
-    "fr": "Canada : mesure administrative, sans condamnation dans les sources consultées. ULCC : recommandation de poursuites pour fausse déclaration de patrimoine, pas un jugement. D’autres procédures le concernant, hors corruption, ne sont pas traitées ici.",
-    "kr": "Kanada: se yon mezi administratif, pa gen kondanasyon nan sous nou te konsilte yo. ULCC: rekòmandasyon pou pouswit pou fo deklarasyon patrimwàn, se pa yon jijman. Lòt pwosedi ki vize l, ki pa gen rapò ak kowonpsyon, pa trete isit la."
+    "fr": "Canada et États-Unis : mesures administratives, sans condamnation dans les sources consultées. ULCC : recommandation de poursuites pour fausse déclaration de patrimoine, pas un jugement. Il est candidat annoncé à l’élection présidentielle : ce dossier ne prend pas position pour ou contre sa candidature. D’autres procédures le concernant, hors corruption, ne sont pas traitées ici.",
+    "kr": "Kanada ak Etazini: mezi administratif, pa gen kondanasyon nan sous nou te konsilte yo. ULCC: rekòmandasyon pou pouswit pou fo deklarasyon patrimwàn, se pa yon jijman. Li se kandida ki anonse pou eleksyon prezidansyèl la: dosye sa a pa pran pozisyon pou oswa kont kandidati li. Lòt pwosedi ki vize l, ki pa gen rapò ak kowonpsyon, pa trete isit la."
    },
    "cats": [
     "ca",
-    "ulcc"
+    "ulcc",
+    "us"
    ],
    "st": [
     0,
     1,
+    2,
     3
    ]
   },
@@ -846,6 +1019,41 @@
      "s": [
       "hl_lamothe_resp"
      ]
+    },
+    {
+     "d": {
+      "k": "2021-10-05",
+      "fr": "5 octobre 2021",
+      "kr": "5 oktòb 2021"
+     },
+     "cat": "press",
+     "st": [
+      1
+     ],
+     "fr": "Pandora Papers : l’ICIJ le cite parmi 97 responsables et politiciens du monde apparaissant dans les données du prestataire offshore Trident Trust. Selon les médias, il s’était dissocié de ses sociétés avant d’entrer au gouvernement mais serait resté actionnaire de certaines pendant son mandat, dont trois sociétés des Îles Vierges britanniques.",
+     "kr": "Pandora Papers: ICIJ site l nan mitan 97 responsab ak politisyen nan mond lan ki parèt nan done founisè òfchò Trident Trust la. Dapre medya yo, li te separe ak konpayi li yo anvan l antre nan gouvènman an men li ta rete aksyonè nan kèk pandan manda li, ki gen twa konpayi Zile Vyèj Britanik.",
+     "s": [
+      "icij_trident",
+      "plenglish",
+      "oldb_hti"
+     ]
+    },
+    {
+     "d": {
+      "k": "2021-10-06",
+      "fr": "6 octobre 2021",
+      "kr": "6 oktòb 2021"
+     },
+     "cat": "resp",
+     "st": [
+      2
+     ],
+     "fr": "Il nie tout lien actif avec des sociétés offshore pendant son mandat (2012-2014). Son secrétariat précise que Lightfoot Ventures est une société immobilière, qu’il a démissionné en octobre 2011 du conseil de Global Voice Group pour éviter un conflit d’intérêts et qu’il s’est retiré de la gestion quotidienne.",
+     "kr": "Li nye nenpòt lyen aktif ak konpayi òfchò pandan manda li (2012-2014). Sekretarya li presize Lightfoot Ventures se yon konpayi imobilye, li demisyone an oktòb 2011 nan konsèy Global Voice Group pou evite yon konfli enterè e li retire nan jesyon chak jou a.",
+     "s": [
+      "plenglish",
+      "icihaiti_lam"
+     ]
     }
    ],
    "resp": null,
@@ -855,6 +1063,7 @@
    },
    "cats": [
     "ca",
+    "press",
     "us"
    ],
    "st": [
@@ -1059,8 +1268,8 @@
     "kr": "Gilbert Bigio"
    },
    "role": {
-    "fr": "Homme d’affaires de premier plan (selon le gouvernement canadien)",
-    "kr": "Biznisman enpòtan (dapre gouvènman kanadyen an)"
+    "fr": "Homme d’affaires, fondateur du GB Group ; décédé le 29 septembre 2026 à 91 ans",
+    "kr": "Biznisman, fondatè GB Group; li mouri 29 septanm 2026 a laj 91 an"
    },
    "items": [
     {
@@ -1081,19 +1290,87 @@
       "aj_dorce",
       "ca_sched"
      ]
+    },
+    {
+     "d": {
+      "k": "2020-08-00",
+      "fr": "août 2020",
+      "kr": "out 2020"
+     },
+     "cat": "audit",
+     "st": [
+      1
+     ],
+     "fr": "La Cour des comptes critique un contrat de dragage de 30 millions de dollars attribué à Repsa SA, société de la famille Bigio, malgré une décision gouvernementale de limiter le contrat à la moitié de ce prix (ICIJ). Cette critique s’inscrit dans un audit plus large de la gestion de plus de 2 milliards de dollars de fonds publics.",
+     "kr": "Kou kont lan kritike yon kontra drajaj 30 milyon dola bay Repsa SA, konpayi fanmi Bigio, malgre yon desizyon gouvènman an pou limite kontra a a mwatye pri sa a (ICIJ). Kritik sa a fè pati yon odit pi laj sou jesyon plis pase 2 milya dola lajan piblik.",
+     "s": [
+      "icij_bigio"
+     ]
+    },
+    {
+     "d": {
+      "k": "2023-02-07",
+      "fr": "7 février 2023",
+      "kr": "7 fevriye 2023"
+     },
+     "cat": "press",
+     "st": [
+      1
+     ],
+     "fr": "Enquête de l’ICIJ (Pandora Papers) : M. Bigio était lié à au moins une douzaine de sociétés offshore (surtout aux Bahamas) et à deux fiducies, dont l’une (Deep Blue Trust) détenait une participation de 31 millions de dollars dans des sociétés haïtiennes et une maison de 3 millions de dollars à Bal Harbour (Floride). En 2016, lui et son épouse ont utilisé des passeports diplomatiques pour aider à créer une société offshore. Posséder une société offshore n’est pas illégal en soi, précise l’ICIJ.",
+     "kr": "Ankèt ICIJ (Pandora Papers): Mesye Bigio te lye ak omwen yon douzèn konpayi òfchò (sitou nan Bahamas) ak de fidisyè, youn nan yo (Deep Blue Trust) te gen yon patisipasyon 31 milyon dola nan konpayi ayisyen e yon kay 3 milyon dola nan Bal Harbour (Florid). An 2016, li menm ak madanm li te sèvi ak paspò diplomatik pou ede kreye yon konpayi òfchò. Posede yon konpayi òfchò pa ilegal nan tèt li, ICIJ presize.",
+     "s": [
+      "icij_bigio"
+     ]
+    },
+    {
+     "d": {
+      "k": "2023-02-07",
+      "fr": "7 février 2023",
+      "kr": "7 fevriye 2023"
+     },
+     "cat": "resp",
+     "st": [
+      2
+     ],
+     "fr": "MM. Bigio et Abdallah n’ont pas répondu aux demandes de commentaire de l’ICIJ. Un avocat de Floride cité par l’ICIJ affirme qu’aucune preuve n’a jamais été fournie d’un lien de M. Bigio avec des gangs et que les violences ont nui à ses affaires.",
+     "kr": "Mesye Bigio ak Abdallah pa t reponn demann kòmantè ICIJ. Yon avoka Florid ICIJ site di pa janm gen prèv ki bay sou yon lyen Mesye Bigio ak gang e vyolans yo fè afè l pèdi.",
+     "s": [
+      "icij_bigio"
+     ]
+    },
+    {
+     "d": {
+      "k": "2026-09-29",
+      "fr": "29 septembre 2026",
+      "kr": "29 septanm 2026"
+     },
+     "cat": "resp",
+     "st": [
+      0
+     ],
+     "fr": "Décès en Floride à 91 ans, annoncé par Le Nouvelliste. Les mesures canadiennes n’étaient pas une condamnation, et il ne peut plus répondre.",
+     "kr": "Li mouri Florid a laj 91 an, Le Nouvelliste anonse sa. Mezi Kanada yo pa t yon kondanasyon, e li pa kapab reponn ankò.",
+     "s": [
+      "nouv_bigio",
+      "dt_bigio"
+     ]
     }
    ],
    "resp": null,
    "unk": {
-    "fr": "Le Canada dit avoir « des raisons de croire » : il s’agit d’une mesure administrative, pas d’un jugement. Aucune condamnation liée à cette inscription n’apparaît dans les sources consultées.",
-    "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
+    "fr": "Mesure administrative canadienne (pas une condamnation). L’enquête de l’ICIJ montre des structures offshore, ce qui n’est pas illégal en soi. Les liens allégués avec des gangs ne sont établis par aucune décision de justice dans les sources consultées. L’intéressé est décédé.",
+    "kr": "Se yon mezi administratif Kanada (pa yon kondanasyon). Ankèt ICIJ montre estrikti òfchò, sa pa ilegal nan tèt li. Pa gen okenn desizyon jistis ki etabli lyen yo alege ak gang nan sous nou te konsilte yo. Moun nan mouri."
    },
    "cats": [
-    "ca"
+    "audit",
+    "ca",
+    "press"
    ],
    "st": [
     0,
-    1
+    1,
+    2
    ]
   },
   {
@@ -1146,8 +1423,8 @@
     "kr": "Sherif Abdallah"
    },
    "role": {
-    "fr": "Homme d’affaires de premier plan (selon le gouvernement canadien)",
-    "kr": "Biznisman enpòtan (dapre gouvènman kanadyen an)"
+    "fr": "Magnat de l’assurance ; consul honoraire d’Italie, s’est auto-suspendu après les sanctions (selon l’ICIJ)",
+    "kr": "Gwo biznisman asirans; konsil onorè Itali, li sispann tèt li apre sanksyon yo (dapre ICIJ)"
    },
    "items": [
     {
@@ -1167,6 +1444,38 @@
       "ca_nr1205",
       "ca_sched"
      ]
+    },
+    {
+     "d": {
+      "k": "2023-02-07",
+      "fr": "7 février 2023",
+      "kr": "7 fevriye 2023"
+     },
+     "cat": "press",
+     "st": [
+      1
+     ],
+     "fr": "Enquête de l’ICIJ (Pandora Papers) : il possédait au moins quatre sociétés aux Bahamas ; en 2017, une société aux Îles Vierges britanniques pour détenir un yacht d’environ 1 million de dollars. Après les sanctions canadiennes, il a démissionné de sa fonction de vice-président de Sogebank et s’est « auto-suspendu » de son poste de consul honoraire d’Italie. Posséder une société offshore n’est pas illégal en soi.",
+     "kr": "Ankèt ICIJ (Pandora Papers): li te posede omwen kat konpayi nan Bahamas; an 2017, yon konpayi nan Zile Vyèj Britanik pou posede yon yatch apeprè 1 milyon dola. Apre sanksyon Kanada yo, li demisyone kòm vis-prezidan Sogebank e li « sispann tèt li » kòm konsil onorè Itali. Posede yon konpayi òfchò pa ilegal nan tèt li.",
+     "s": [
+      "icij_bigio"
+     ]
+    },
+    {
+     "d": {
+      "k": "2023-02-07",
+      "fr": "7 février 2023",
+      "kr": "7 fevriye 2023"
+     },
+     "cat": "resp",
+     "st": [
+      2
+     ],
+     "fr": "N’a pas répondu aux demandes de commentaire de l’ICIJ.",
+     "kr": "Li pa t reponn demann kòmantè ICIJ.",
+     "s": [
+      "icij_bigio"
+     ]
     }
    ],
    "resp": null,
@@ -1175,11 +1484,13 @@
     "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
    },
    "cats": [
-    "ca"
+    "ca",
+    "press"
    ],
    "st": [
     0,
-    1
+    1,
+    2
    ]
   },
   {
@@ -1458,8 +1769,8 @@
     "kr": "Nenel Cassy"
    },
    "role": {
-    "fr": "Fonctions exactes à sourcer (le gouvernement canadien le classe parmi l’élite politique et économique)",
-    "kr": "Fonksyon egzak yo pou verifye (gouvènman kanadyen an klase l nan elit politik ak ekonomik la)"
+    "fr": "Ancien sénateur des Nippes",
+    "kr": "Ansyen senatè Nip"
    },
    "items": [
     {
@@ -1471,14 +1782,64 @@
      "cat": "ca",
      "st": [
       0,
-      1,
-      4
+      1
      ],
      "fr": "Inscrit(e) par le Canada sur la liste des sanctions visant Haïti (partie 2 : actes de corruption importants). Motif officiel : auraient commis des actes de corruption importants et auraient des liens établis avec des gangs criminels (analyse d’impact publiée à la Gazette).",
      "kr": "Kanada mete l sou lis sanksyon li yo pou Ayiti (pati 2: aksyon kowonpi enpòtan). Rezon ofisyèl: yo ta fè aksyon kowonpi enpòtan e yo ta gen lyen etabli ak gang kriminèl (analiz enpak ki pibliye nan Gazèt la).",
      "s": [
       "ca_56",
       "ca_sched"
+     ]
+    },
+    {
+     "d": {
+      "k": "2026-09-08",
+      "fr": "8 septembre 2026",
+      "kr": "8 septanm 2026"
+     },
+     "cat": "un",
+     "st": [
+      1
+     ],
+     "fr": "Rapport final du Groupe d’experts de l’ONU (daté du 8 septembre 2026, rendu public début octobre) : lorsqu’il était sénateur, il aurait utilisé son influence pour faire nommer deux responsables du Bureau de monétisation des programmes d’aide au développement ; l’un d’eux aurait détourné et blanchi des sommes importantes, dont une partie lui aurait été versée illégalement. Le rapport l’accuse aussi de soutenir des acteurs armés et rappelle les sanctions du Canada (mars 2023), des États-Unis (décembre 2023, pour corruption, selon le rapport) et une interdiction d’entrée en République dominicaine (avril 2023).",
+     "kr": "Rapò final Gwoup ekspè ONU a (ki date 8 septanm 2026, pibliye kòmansman oktòb): lè l te senatè, li ta sèvi ak enfliyans li pou fè nonmen de responsab nan Biwo monetizasyon pwogram èd devlopman an; youn nan yo ta detounen e blanchi gwo lajan, yon pati ta vèse l ilegalman. Rapò a akize l tou pou sipòte moun ame e li raple sanksyon Kanada (mas 2023), Etazini (desanm 2023, pou kowonpsyon, dapre rapò a) ak yon entèdiksyon antre Repiblik dominikèn (avril 2023).",
+     "s": [
+      "un_juno",
+      "un_ap",
+      "un_ht"
+     ]
+    },
+    {
+     "d": {
+      "k": "2025-08-02",
+      "fr": "2 août 2025",
+      "kr": "2 out 2025"
+     },
+     "cat": "un",
+     "st": [
+      1
+     ],
+     "fr": "Arrêté le 2 août 2025 (complot contre la sûreté de l’État, financement de groupes criminels, tentative de meurtre, association de malfaiteurs), puis remis en liberté le 19 août 2025 ; des sources proches de l’enquête auraient dit aux experts que l’affaire a été classée sans suite.",
+     "kr": "Yo arete l 2 out 2025 (konplo kont sekirite Leta, finansman gwoup kriminèl, tantativ asasina, asosyasyon malfektè), epi yo lage l 19 out 2025; sous ki pwòch ankèt la ta di ekspè yo dosye a klase san swit.",
+     "s": [
+      "un_juno"
+     ]
+    },
+    {
+     "d": {
+      "k": "2026-10-15",
+      "fr": "15 octobre 2026",
+      "kr": "15 oktòb 2026"
+     },
+     "cat": "resp",
+     "st": [
+      2
+     ],
+     "fr": "Les experts disent ne pas avoir reçu de réponse de sa part au moment de la rédaction. Il a ensuite publiquement affirmé n’avoir jamais financé de gangs ni participé à des actes criminels (Haitian Times).",
+     "kr": "Ekspè yo di yo pa t resevwa okenn repons nan men l lè yo t ap ekri rapò a. Apre sa, li afime piblikman li pa janm finanse gang ni patisipe nan zak kriminèl (Haitian Times).",
+     "s": [
+      "un_ht",
+      "un_juno"
      ]
     }
    ],
@@ -1488,12 +1849,13 @@
     "kr": "Kanada di li gen « rezon pou kwè »: se yon mezi administratif, se pa yon jijman. Pa gen kondanasyon ki lye ak lis sa a nan sous nou te konsilte yo."
    },
    "cats": [
-    "ca"
+    "ca",
+    "press"
    ],
    "st": [
     0,
     1,
-    4
+    2
    ]
   },
   {
@@ -1615,6 +1977,26 @@
       "ca_nr0615",
       "ca_sched"
      ]
+    },
+    {
+     "d": {
+      "k": "2026-10-06",
+      "fr": "6 octobre 2026",
+      "kr": "6 oktòb 2026"
+     },
+     "cat": "un",
+     "st": [
+      0,
+      1,
+      4
+     ],
+     "fr": "Inscrit sur la liste de sanctions de l’ONU (seul politicien de la liste ; date d’inscription à vérifier). Ses comptes en Haïti ont été gelés mais ne contenaient que de petites sommes : 421 dollars sur l’un d’eux, selon l’AP citant le Groupe d’experts.",
+     "kr": "Li sou lis sanksyon ONU a (sèl politisyen sou lis la; dat enskripsyon pou verifye). Kont li yo an Ayiti jele men yo te genyen ti kòb sèlman: 421 dola sou youn nan yo, dapre AP ki site Gwoup ekspè a.",
+     "s": [
+      "un_ap",
+      "un_wired",
+      "un_juno"
+     ]
     }
    ],
    "resp": null,
@@ -1624,11 +2006,13 @@
    },
    "cats": [
     "ca",
-    "parl"
+    "parl",
+    "press"
    ],
    "st": [
     0,
-    1
+    1,
+    4
    ]
   },
   {
@@ -1964,6 +2348,22 @@
      "s": [
       "dea_philippe"
      ]
+    },
+    {
+     "d": {
+      "k": "2026-09-08",
+      "fr": "8 septembre 2026",
+      "kr": "8 septanm 2026"
+     },
+     "cat": "un",
+     "st": [
+      1
+     ],
+     "fr": "Le Groupe d’experts de l’ONU (rapport 2026) affirme qu’il entretient des liens étroits avec des gangs et soutient la coalition Viv Ansanm ; il aurait rencontré à plusieurs reprises Jean Misnord, alias « Fado », numéro trois du gang Simon Pelé, la dernière fois en janvier 2026. Accusation non jugée ; aucune réponse de sa part trouvée dans les sources consultées.",
+     "kr": "Gwoup ekspè ONU a (rapò 2026) afime li gen lyen etwat ak gang e li sipòte kowalisyon Viv Ansanm; li ta rankontre plizyè fwa Jean Misnord, alyas « Fado », nimewo twa gang Simon Pelé, dènye fwa a nan janvye 2026. Akizasyon san jijman; nou pa jwenn okenn repons li nan sous nou te konsilte yo.",
+     "s": [
+      "un_juno"
+     ]
     }
    ],
    "resp": null,
@@ -1973,10 +2373,12 @@
    },
    "cats": [
     "court",
-    "parl"
+    "parl",
+    "press"
    ],
    "st": [
-    0
+    0,
+    1
    ]
   },
   {
@@ -2632,6 +3034,64 @@
    ]
   },
   {
+   "id": "petitfrere",
+   "name": {
+    "fr": "Rosemila Petit Frère",
+    "kr": "Rosemila Petit Frère"
+   },
+   "role": {
+    "fr": "Ancienne maire d’Arcahaie (2016-2020)",
+    "kr": "Ansyen majistra Akayè (2016-2020)"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2026-09-08",
+      "fr": "8 septembre 2026",
+      "kr": "8 septanm 2026"
+     },
+     "cat": "un",
+     "st": [
+      1
+     ],
+     "fr": "Rapport final du Groupe d’experts de l’ONU : elle aurait obtenu, grâce à des relations dans la police, des marchés publics de fourniture d’uniformes sans mise en concurrence ni contrôle suffisant, et utilisé ses relations politiques pour faire nommer des personnes à des postes stratégiques afin de détourner des fonds. Une partie de ces fonds aurait été versée à un chef de gang ; elle les aurait blanchis via trois entités commerciales lui appartenant. Allégations du rapport, non jugées.",
+     "kr": "Rapò final Gwoup ekspè ONU a: li ta jwenn, gras ak relasyon nan lapolis, kontra piblik pou founiti inifòm san konpetisyon ni kontwòl ase, e li ta sèvi ak relasyon politik li pou fè nonmen moun nan pòs estratejik pou detounen lajan. Yon pati nan lajan sa yo ta vèse bay yon chèf gang; li ta blanchi yo atravè twa antite komèsyal ki pou li. Alegasyon rapò a, san jijman.",
+     "s": [
+      "un_juno",
+      "un_ap"
+     ]
+    },
+    {
+     "d": {
+      "k": "2026-10-07",
+      "fr": "7 octobre 2026",
+      "kr": "7 oktòb 2026"
+     },
+     "cat": "resp",
+     "st": [
+      2
+     ],
+     "fr": "Elle a répondu au Groupe d’experts en contestant ses constatations ; après examen, les experts indiquent maintenir leurs conclusions.",
+     "kr": "Li reponn Gwoup ekspè a e li diskite konstat li yo; apre egzamen, ekspè yo di yo kenbe konklizyon yo.",
+     "s": [
+      "un_juno"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Allégations d’un rapport de l’ONU, sans jugement dans les sources consultées. Le rapport contient aussi des allégations de soutien à des groupes armés visant d’autres personnes : elles relèvent de la violence armée et ne sont pas reprises ici.",
+    "kr": "Se alegasyon yon rapò ONU, san jijman nan sous nou te konsilte yo. Rapò a gen tou alegasyon sou sipò bay gwoup ame ki vize lòt moun: sa yo se zafè vyolans ame e yo pa repran isit la."
+   },
+   "cats": [
+    "press"
+   ],
+   "st": [
+    1,
+    2
+   ]
+  },
+  {
    "id": "ulcc",
    "name": {
     "fr": "ULCC : rapports transmis à la justice, suites et limites",
@@ -2752,6 +3212,159 @@
    },
    "cats": [
     "ulcc"
+   ],
+   "st": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "onu",
+   "name": {
+    "fr": "ONU : Groupe d’experts sur Haïti et sanctions (rapport 2026)",
+    "kr": "ONU: Gwoup ekspè sou Ayiti ak sanksyon (rapò 2026)"
+   },
+   "role": {
+    "fr": "Rapport final du 8 septembre 2026 (période 17 oct. 2025 – 16 juil. 2026)",
+    "kr": "Rapò final 8 septanm 2026 (peryòd 17 okt. 2025 – 16 jiyè 2026)"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2023-00-00",
+      "fr": "2023",
+      "kr": "2023"
+     },
+     "cat": "un",
+     "st": [
+      1
+     ],
+     "fr": "Dans un rapport de 2023, le Groupe d’experts écrit que l’influence des politiciens et des acteurs financiers sur les activités des gangs est systémique, et que les ports sont surtout contrôlés par des hommes d’affaires et des familles marchandes (cité par Wiredja).",
+     "kr": "Nan yon rapò 2023, Gwoup ekspè a ekri enfliyans politisyen ak aktè finansye sou aktivite gang yo sistemik, e biznisman ak fanmi komèsan kontwole pò yo sitou (Wiredja site sa).",
+     "s": [
+      "un_wired"
+     ]
+    },
+    {
+     "d": {
+      "k": "2026-09-08",
+      "fr": "8 septembre 2026",
+      "kr": "8 septanm 2026"
+     },
+     "cat": "un",
+     "st": [
+      1
+     ],
+     "fr": "Le Groupe d’experts dit avoir documenté le rôle de certains responsables publics, anciens politiciens et acteurs économiques qui soutiennent directement des gangs ou affaiblissent l’État.",
+     "kr": "Gwoup ekspè a di li dokimante wòl kèk responsab piblik, ansyen politisyen ak aktè ekonomik ki sipòte gang dirèkteman oswa ki febli Leta.",
+     "s": [
+      "un_ecoi",
+      "un_juno"
+     ]
+    },
+    {
+     "d": {
+      "k": "2026-10-06",
+      "fr": "6 octobre 2026",
+      "kr": "6 oktòb 2026"
+     },
+     "cat": "un",
+     "st": [
+      0,
+      1
+     ],
+     "fr": "Constat sur les sanctions : sur les neuf personnes sanctionnées par l’ONU, seuls les comptes de Kempes Sanon et de Prophane Victor ont été gelés, pour de petites sommes. Le rapport estime que la grande majorité de ceux qui soutiennent les gangs n’ont pas été désignés (AP). Le décret électoral exclut les personnes sous sanctions de l’ONU, mais l’effet serait limité.",
+     "kr": "Konstat sou sanksyon yo: sou nèf moun ONU sanksyone, se sèlman kont Kempes Sanon ak Prophane Victor ki jele, pou ti kantite lajan. Rapò a konsidere pifò moun ki sipòte gang yo pa deziyen (AP). Dekrè eleksyon an eskli moun ki sou sanksyon ONU, men efè l ta limite.",
+     "s": [
+      "un_ap",
+      "un_juno"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Un rapport d’experts n’est pas un jugement. Plusieurs personnes citées contestent ses constats, et les experts disent avoir transmis ces réponses au Comité des sanctions tout en maintenant leurs conclusions. Les allégations visant d’autres personnes pour des violences armées ne sont pas reprises ici.",
+    "kr": "Yon rapò ekspè se pa yon jijman. Plizyè moun yo site diskite konstat li yo, e ekspè yo di yo voye repons sa yo bay Komite sanksyon an men yo kenbe konklizyon yo. Alegasyon ki vize lòt moun pou vyolans ame pa repran isit la."
+   },
+   "cats": [
+    "press"
+   ],
+   "st": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "elections",
+   "name": {
+    "fr": "Élections 2026-2027 : sanctions et candidatures (contexte)",
+    "kr": "Eleksyon 2026-2027: sanksyon ak kandidati (kontèks)"
+   },
+   "role": {
+    "fr": "Pas une accusation : ce qui entoure les candidats concernés",
+    "kr": "Se pa yon akizasyon: sa ki antoure kandida ki konsène yo"
+   },
+   "items": [
+    {
+     "d": {
+      "k": "2026-06-30",
+      "fr": "30 juin 2026",
+      "kr": "30 jen 2026"
+     },
+     "cat": "us",
+     "st": [
+      1
+     ],
+     "fr": "Selon des élus américains, le premier rapport du département d’État au Congrès, remis le 30 juin 2026 au titre de la loi de 2025 sur la collusion criminelle en Haïti, ne recense que des personnes déjà sanctionnées.",
+     "kr": "Dapre eli ameriken yo, premye rapò Depatman Deta a bay Kongrè a, 30 jen 2026, dapre lwa 2025 sou konplisite kriminèl an Ayiti, sèlman site moun ki te deja sanksyone.",
+     "s": [
+      "rio_dem",
+      "juno_letter"
+     ]
+    },
+    {
+     "d": {
+      "k": "2026-09-28",
+      "fr": "28 septembre 2026",
+      "kr": "28 septanm 2026"
+     },
+     "cat": "us",
+     "st": [
+      1,
+      2
+     ],
+     "fr": "Les mêmes élus disent que l’échéance légale pour de nouvelles sanctions est passée sans action ; un porte-parole du département d’État répond que les États-Unis appliquent la loi avec force, y compris des mesures de visa obligatoires (OCCRP, via BLiTZ).",
+     "kr": "Menm eli sa yo di dat limit legal pou nouvo sanksyon yo pase san aksyon; yon pòtparòl Depatman Deta a reponn Etazini ap aplike lwa a avèk fòs, ak mezi vizas obligatwa (OCCRP, atravè BLiTZ).",
+     "s": [
+      "rio_dem",
+      "blitz"
+     ]
+    },
+    {
+     "d": {
+      "k": "2026-11-25",
+      "fr": "25 novembre 2026",
+      "kr": "25 novanm 2026"
+     },
+     "cat": "resp",
+     "st": [
+      0
+     ],
+     "fr": "Quatre organisations du secteur privé (CCIO, CCIHC, ADIH, Institut Macaya) invitent les personnes sous sanctions internationales, ou dont l’intégrité est mise en cause sur des bases documentées, à envisager le retrait de leur candidature.",
+     "kr": "Kat òganizasyon sektè prive (CCIO, CCIHC, ADIH, Enstiti Makaya) envite moun ki sou sanksyon entènasyonal, oswa ki gen entegrite yo mete an kesyon sou baz dokimante, pou yo konsidere retire kandidati yo.",
+     "s": [
+      "rezo_cands"
+     ]
+    }
+   ],
+   "resp": null,
+   "unk": {
+    "fr": "Cette fiche donne du contexte et ne recommande aucun candidat ni aucun parti. Le calendrier électoral et la liste des candidats peuvent changer : à vérifier.",
+    "kr": "Fich sa a bay kontèks e li pa rekòmande okenn kandida ni pati. Kalandriye eleksyon an ak lis kandida yo ka chanje: pou verifye."
+   },
+   "cats": [
+    "us"
    ],
    "st": [
     0,
@@ -3068,6 +3681,7 @@
   "parl",
   "mag",
   "ulcc",
+  "press",
   "ca",
   "us",
   "court",
